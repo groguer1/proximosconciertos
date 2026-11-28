@@ -1,34 +1,7 @@
-// Generado por actualizar.py el 2026-11-27. No editar a mano.
+// Generado por actualizar.py el 2026-11-28. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-11-27",
+ "actualizado": "2026-11-28",
  "eventos": [
-  {
-   "titulo": "ACCEPT",
-   "fecha": "2026-11-27T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/accept-20261127/",
-   "entradas": "https://www.getrock.es/conciertos/accept/valencia-2026#tickets",
-   "agotado": false
-  },
-  {
-   "titulo": "La Plazuela - Lugar nº0 (D.L.Y.) Tour",
-   "fecha": "2026-11-27T21:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/la-plazuela-lugar-n-0-d-l-y-tour/27-11-2026/21:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2651315",
-   "agotado": false
-  },
-  {
-   "titulo": "LA M.O.D.A. - La maravillosa orquesta del alcohol 2026",
-   "fecha": "2026-11-28T21:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/la-m-o-d-a-la-maravillosa-orquesta-del-alcohol-2026/28-11-2026/21:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2931882",
-   "agotado": false
-  },
   {
    "titulo": "Mind Enterprises",
    "fecha": "2026-11-28T21:00:00",
@@ -751,7 +724,7 @@ window.AGENDA = {
   },
   {
    "titulo": "In The Hood - Wade",
-   "fecha": "2027-02-07",
+   "fecha": "2027-02-07T16:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/wade-20270207/",
@@ -1736,8 +1709,8 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/hijos-de-la-ruina-fin-de-gira-2027/29-10-2027/20:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2797624",
-   "agotado": false
+   "entradas": null,
+   "agotado": true
   },
   {
    "titulo": "Lucho RK - Sordo de un pie Tour",
@@ -1808,7 +1781,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/heilung-eld-geit-fardha-europe-tour/2-12-2027/20:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/heilung-en-madrid-2027-02-dic-entradas",
    "agotado": false
   },
   {
