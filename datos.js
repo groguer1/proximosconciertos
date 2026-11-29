@@ -3,15 +3,6 @@ window.AGENDA = {
  "actualizado": "2026-11-29",
  "eventos": [
   {
-   "titulo": "Víctor Manuel - Solo a solas conmigo",
-   "fecha": "2026-11-29T19:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/v-ctor-manuel-solo-a-solas-conmigo/29-11-2026/19:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2642305",
-   "agotado": false
-  },
-  {
    "titulo": "75 Aniversario Camarón",
    "fecha": "2026-12-01T20:30:00",
    "ciudad": "Madrid",
@@ -115,7 +106,7 @@ window.AGENDA = {
    "fecha": "2026-12-11T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida",
+   "info": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida/11-12-2026/21:00",
    "entradas": null,
    "agotado": true
   },
@@ -160,7 +151,7 @@ window.AGENDA = {
    "fecha": "2026-12-12T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida",
+   "info": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida/12-12-2026/21:00",
    "entradas": null,
    "agotado": true
   },
@@ -250,7 +241,7 @@ window.AGENDA = {
    "fecha": "2026-12-21T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour",
+   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/21-12-2026/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -259,7 +250,7 @@ window.AGENDA = {
    "fecha": "2026-12-22T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour",
+   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/22-12-2026/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -268,7 +259,7 @@ window.AGENDA = {
    "fecha": "2026-12-23T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour",
+   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/23-12-2026/20:30",
    "entradas": null,
    "agotado": false
   },
