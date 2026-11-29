@@ -3,7 +3,7 @@
  "slug": "carolina-durante",
  "tipo": "MusicGroup",
  "gira": "Fin de la aventura",
- "revisado": "2026-11-23",
+ "revisado": "2026-11-29",
  "fuente": "https://carolinadurante.com/conciertos/",
  "fuente_nombre": "web oficial de Carolina Durante",
  "nota_2027": "Su web oficial publica una fecha en 2027: Madrid, Movistar Arena, el 8 de enero.",
@@ -59,8 +59,7 @@
    "08.01.27",
    "12.12.26",
    "26.11.26",
-   "26.12.26",
-   "28.11.26"
+   "26.12.26"
   ]
  }
 }

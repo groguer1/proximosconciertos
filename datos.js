@@ -1,25 +1,7 @@
-// Generado por actualizar.py el 2026-11-28. No editar a mano.
+// Generado por actualizar.py el 2026-11-29. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-11-28",
+ "actualizado": "2026-11-29",
  "eventos": [
-  {
-   "titulo": "Mind Enterprises",
-   "fecha": "2026-11-28T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/mind-enterprises-20261128/",
-   "entradas": "https://www.roigarena.com/es/event/mind-enterprises-20261128/tickets/",
-   "agotado": false
-  },
-  {
-   "titulo": "125 años Iberdrola - Estopa",
-   "fecha": "2026-11-28T21:15:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/125-anos-iberdrola-estopa-roig-arena-20260525/",
-   "entradas": null,
-   "agotado": false
-  },
   {
    "titulo": "Víctor Manuel - Solo a solas conmigo",
    "fecha": "2026-11-29T19:00:00",
