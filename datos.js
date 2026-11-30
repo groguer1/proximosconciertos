@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-11-29. No editar a mano.
+// Generado por actualizar.py el 2026-11-30. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-11-29",
+ "actualizado": "2026-11-30",
  "eventos": [
   {
    "titulo": "75 Aniversario Camarón",
@@ -1731,12 +1731,30 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Depedro",
+   "fecha": "2027-11-26T22:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/depedro-20271126/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3092513?hl=es-ES",
+   "agotado": false
+  },
+  {
    "titulo": "\"Legacy\", a Pink Floyd Tribute Show",
    "fecha": "2027-11-27",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/roger-water-20271127/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/select/3082766?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Mil y Una Noches, 20 Conmigo Gira Despedida 2027 - Maki & María Artés",
+   "fecha": "2027-11-27T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/maki-maria-artes-20271127/",
+   "entradas": null,
    "agotado": false
   },
   {
