@@ -2,7 +2,7 @@
  "artista": "Vetusta Morla",
  "slug": "vetusta-morla",
  "gira": "Gira de Vuelta Canciones de Ida",
- "revisado": "2026-11-27",
+ "revisado": "2026-12-03",
  "fuente": "https://www.vetustamorla.com/gira/",
  "fuente_nombre": "web oficial de Vetusta Morla",
  "nota_2027": "Sí. A 27 de noviembre de 2026, la web oficial de Vetusta Morla anuncia dieciséis fechas en 2027, casi todas en festivales: SanSan (Benicàssim), Toledo Beat, Vive Linares, Tarraco Arena (Tarragona), Ouren Sound Fest, Stone & Music (Mérida), Antorchas (Albacete), Gran Reserva (Calahorra), Cruïlla (Barcelona), BBK Live (Bilbao), PortAmérica, Santander Music, Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña) y Cordobita Fest (Córdoba). En los festivales de varios días, el día de su actuación aún no está publicado.",
@@ -192,6 +192,15 @@
    "fecha_fin": "2027-08-07"
   },
   {
+   "fecha": "2027-08-12",
+   "hora": "",
+   "ciudad": "Gandía",
+   "recinto": "Festival Mediterránea",
+   "entradas": "https://festivalmediterranea.com",
+   "ficha": "https://www.vetustamorla.com/gira/gandia-festival-mediterranea-2027/",
+   "fecha_fin": "2027-08-14"
+  },
+  {
    "fecha": "2027-08-19",
    "hora": "",
    "ciudad": "Almería",
@@ -240,6 +249,7 @@
    "cadiz-bahia-sound-2027",
    "calahorra-gran-reserva-festival-2027",
    "cordoba-cordobita-fest-2027",
+   "gandia-festival-mediterranea-2027",
    "linares-vive-linares-2027",
    "merida-stone-music-festival-2027",
    "ourense-ouren-sound-fest-2027",

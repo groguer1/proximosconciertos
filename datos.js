@@ -1,25 +1,7 @@
-// Generado por actualizar.py el 2026-11-30. No editar a mano.
+// Generado por actualizar.py el 2026-12-03. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-03",
  "eventos": [
-  {
-   "titulo": "75 Aniversario Camarón",
-   "fecha": "2026-12-01T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/75-aniversario-camaron/1-12-2026/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2671548",
-   "agotado": false
-  },
-  {
-   "titulo": "Marta Santos - Aquí no sobra nadie",
-   "fecha": "2026-12-02T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/marta-santos-aqu-no-sobra-nadie/2-12-2026/20:30",
-   "entradas": "https://tickets.baila.fm/marta-santos-madrid-2026",
-   "agotado": false
-  },
   {
    "titulo": "Bunbury - Nuevas mutaciones Tour 2026",
    "fecha": "2026-12-04T20:30:00",
@@ -44,7 +26,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/nina-pastori-20261206/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/2982017?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -175,7 +157,7 @@ window.AGENDA = {
   },
   {
    "titulo": "The Trouble With The Truth Tour - Macy Gray",
-   "fecha": "2026-12-15T20:15:00",
+   "fecha": "2026-12-15T21:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/",
@@ -269,8 +251,8 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/taburete-el-perro-que-fuma-tour-2026/26-12-2026/21:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2630430",
-   "agotado": false
+   "entradas": null,
+   "agotado": true
   },
   {
    "titulo": "Amaral - Dolce Vita Tour Fin de Gira",
@@ -359,7 +341,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/universo-makina-20270109/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3009310?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -697,7 +679,7 @@ window.AGENDA = {
   },
   {
    "titulo": "In The Hood - Wade",
-   "fecha": "2027-02-07T16:00:00",
+   "fecha": "2027-02-07",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/wade-20270207/",
@@ -894,6 +876,15 @@ window.AGENDA = {
    "agotado": true
   },
   {
+   "titulo": "Benito Kamelas",
+   "fecha": "2027-03-12T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/benito-kamelas-20270312/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3094716?hl=es-ES",
+   "agotado": false
+  },
+  {
    "titulo": "Siloé",
    "fecha": "2027-03-13T20:45:00",
    "ciudad": "Madrid",
@@ -908,7 +899,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/benito-kamelas-20270313/",
-   "entradas": "https://www.roigarena.com/es/event/benito-kamelas-20270313/tickets/",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1659,6 +1650,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Pablo Alborán - TOUR SINFØNICO 2027",
+   "fecha": "2027-10-16",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/pablo-alboran-tour-sinfonico-2027/16-10-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Rodrigo Cuevas - La Belleza",
    "fecha": "2027-10-22T20:30:00",
    "ciudad": "Madrid",
@@ -1722,6 +1722,24 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Rels B - FLAKK TOUR",
+   "fecha": "2027-11-19T20:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/rels-b-flakk-tour-20271119/",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Dream Theater",
+   "fecha": "2027-11-21",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/dream-theater/21-11-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "El Kanka - Gira La Calma",
    "fecha": "2027-11-26T21:00:00",
    "ciudad": "Madrid",
@@ -1754,7 +1772,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/maki-maria-artes-20271127/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/62563",
    "agotado": false
   },
   {
@@ -1794,12 +1812,30 @@ window.AGENDA = {
    "agotado": true
   },
   {
+   "titulo": "Rels B - Flakk Tour 2027",
+   "fecha": "2027-12-08T20:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/rels-b/8-12-2027/20:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Pignoise - Anunciado en Televisión Gira 2027",
    "fecha": "2027-12-10T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/pignoise-anunciado-en-televisi-n-gira-2027/10-12-2027/21:00",
    "entradas": "https://tickets.baila.fm/pignoise-en-madrid-2027",
+   "agotado": false
+  },
+  {
+   "titulo": "La Pegatina - Gira Salas del Barrio",
+   "fecha": "2027-12-10T21:30:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/la-pegatina-gira-salas-del-barrio-20271210/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/62611",
    "agotado": false
   },
   {
