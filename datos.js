@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-03. No editar a mano.
+// Generado por actualizar.py el 2026-12-04. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "eventos": [
   {
    "titulo": "Bunbury - Nuevas mutaciones Tour 2026",
@@ -670,7 +670,7 @@ window.AGENDA = {
   },
   {
    "titulo": "Raule",
-   "fecha": "2027-02-06T21:30:00",
+   "fecha": "2027-02-06T21:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/Raule-20270206/",
@@ -683,7 +683,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/wade-20270207/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3094184?hl=es-ES",
    "agotado": false
   },
   {
@@ -1074,15 +1074,6 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "La Pantera",
-   "fecha": "2027-04-14",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/la-pantera-20270414/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3078790?hl=es-ES",
-   "agotado": false
-  },
-  {
    "titulo": "Quevedo - El Baifo Tour 2027",
    "fecha": "2027-04-14T20:30:00",
    "ciudad": "Madrid",
@@ -1090,6 +1081,15 @@ window.AGENDA = {
    "info": "https://www.movistararena.es/programacion/evento/quevedo-el-baifo-tour-2027",
    "entradas": null,
    "agotado": true
+  },
+  {
+   "titulo": "La Pantera",
+   "fecha": "2027-04-14T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/la-pantera-20270414/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3078790?hl=es-ES",
+   "agotado": false
   },
   {
    "titulo": "Quevedo - El Baifo Tour 2027",
@@ -1398,21 +1398,21 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "D. Valentino",
+   "fecha": "2027-05-23T20:30:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
+   "entradas": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/tickets/",
+   "agotado": false
+  },
+  {
    "titulo": "Fall Out Boy - Twilight of the Punks Tour",
    "fecha": "2027-05-23T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/fall-out-boy-twilight-of-the-punks-tour/23-5-2027/20:30",
    "entradas": "https://www.ticketmaster.es/event/412819502?subchannel_id=43&brand=base_mb_es",
-   "agotado": false
-  },
-  {
-   "titulo": "D. Valentino",
-   "fecha": "2027-05-23T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/",
-   "entradas": "https://www.roigarena.com/es/event/d-valentino-en-valencia-20270523/tickets/",
    "agotado": false
   },
   {
@@ -1578,6 +1578,15 @@ window.AGENDA = {
    "agotado": true
   },
   {
+   "titulo": "Discoteca de los 80s",
+   "fecha": "2027-07-24",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/discoteca-de-los-80s/24-7-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Ultraligera - Lapsus Tour",
    "fecha": "2027-09-08T20:45:00",
    "ciudad": "Madrid",
@@ -1623,21 +1632,21 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "Siloé",
-   "fecha": "2027-10-09",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/20271009-siloe/",
-   "entradas": "https://entradas.siloemusic.es/siloe-terrorismo-emocional-deluxe-tour-valencia-2027",
-   "agotado": false
-  },
-  {
    "titulo": "Paula Mattheus",
    "fecha": "2027-10-09T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/paula-mattheus/9-10-2027/20:30",
    "entradas": "https://tickets.baila.fm/paula-mattheus-2027-09-oct-madrid-entradas",
+   "agotado": false
+  },
+  {
+   "titulo": "Siloé",
+   "fecha": "2027-10-09T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/20271009-siloe/",
+   "entradas": "https://entradas.siloemusic.es/siloe-terrorismo-emocional-deluxe-tour-valencia-2027",
    "agotado": false
   },
   {
@@ -1727,7 +1736,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/rels-b-flakk-tour-20271119/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3094826?hl=es-ES",
    "agotado": false
   },
   {
@@ -1736,7 +1745,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/dream-theater/21-11-2027/00:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/dream-theater-en-madrid-2027-21-nov-entradas",
    "agotado": false
   },
   {
@@ -1759,7 +1768,7 @@ window.AGENDA = {
   },
   {
    "titulo": "\"Legacy\", a Pink Floyd Tribute Show",
-   "fecha": "2027-11-27",
+   "fecha": "2027-11-27T20:30:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/roger-water-20271127/",
@@ -1817,7 +1826,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/rels-b/8-12-2027/20:00",
-   "entradas": null,
+   "entradas": "https://www.ticketmaster.es/event/1734617834?subchannel_id=43&brand=base_mb_es",
    "agotado": false
   },
   {

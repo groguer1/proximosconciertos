@@ -2,7 +2,7 @@
  "artista": "Vetusta Morla",
  "slug": "vetusta-morla",
  "gira": "Gira de Vuelta Canciones de Ida",
- "revisado": "2026-12-03",
+ "revisado": "2026-12-04",
  "fuente": "https://www.vetustamorla.com/gira/",
  "fuente_nombre": "web oficial de Vetusta Morla",
  "nota_2027": "Sí. A 27 de noviembre de 2026, la web oficial de Vetusta Morla anuncia dieciséis fechas en 2027, casi todas en festivales: SanSan (Benicàssim), Toledo Beat, Vive Linares, Tarraco Arena (Tarragona), Ouren Sound Fest, Stone & Music (Mérida), Antorchas (Albacete), Gran Reserva (Calahorra), Cruïlla (Barcelona), BBK Live (Bilbao), PortAmérica, Santander Music, Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña) y Cordobita Fest (Córdoba). En los festivales de varios días, el día de su actuación aún no está publicado.",
@@ -183,6 +183,14 @@
    "fecha_fin": "2027-07-10"
   },
   {
+   "fecha": "2027-08-01",
+   "hora": "",
+   "ciudad": "Torrevieja",
+   "recinto": "Low Festival",
+   "entradas": "https://lowfestival.es",
+   "ficha": "https://www.vetustamorla.com/gira/torrevieja-low-festival-2027/"
+  },
+  {
    "fecha": "2027-08-06",
    "hora": "",
    "ciudad": "Santander",
@@ -256,7 +264,8 @@
    "portas-festival-portamerica-2027",
    "santander-santander-music-2027",
    "tarragona-tarraco-arena-2027",
-   "toledo-toledo-beat-2027"
+   "toledo-toledo-beat-2027",
+   "torrevieja-low-festival-2027"
   ]
  }
 }
