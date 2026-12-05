@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-04. No editar a mano.
+// Generado por actualizar.py el 2026-12-05. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "eventos": [
-  {
-   "titulo": "Bunbury - Nuevas mutaciones Tour 2026",
-   "fecha": "2026-12-04T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/bunbury-nuevas-mutaciones-tour-2026/4-12-2026/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2730982",
-   "agotado": false
-  },
   {
    "titulo": "De Pata Negra a Raimundo Amador",
    "fecha": "2026-12-05T21:00:00",
