@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-05. No editar a mano.
+// Generado por actualizar.py el 2026-12-06. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "eventos": [
-  {
-   "titulo": "De Pata Negra a Raimundo Amador",
-   "fecha": "2026-12-05T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/raimundoamador-20261205/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/2965630?hl=es-ES",
-   "agotado": false
-  },
   {
    "titulo": "Niña Pastori",
    "fecha": "2026-12-06T21:00:00",
