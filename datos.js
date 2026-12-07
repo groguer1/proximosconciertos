@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-06. No editar a mano.
+// Generado por actualizar.py el 2026-12-07. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "eventos": [
-  {
-   "titulo": "Niña Pastori",
-   "fecha": "2026-12-06T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/nina-pastori-20261206/",
-   "entradas": null,
-   "agotado": false
-  },
   {
    "titulo": "Nuevas Mutaciones Tour 2026 - Bunbury",
    "fecha": "2026-12-07T20:30:00",
@@ -18,15 +9,6 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/",
    "entradas": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/tickets/",
-   "agotado": false
-  },
-  {
-   "titulo": "Mónica Naranjo- Greatest Hits Tour España 2026",
-   "fecha": "2026-12-07T21:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/m-nica-naranjo-greatest-hits-tour-espa-a-2026/7-12-2026/21:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2862723",
    "agotado": false
   },
   {
@@ -1070,7 +1052,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/la-pantera-20270414/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3078790?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
