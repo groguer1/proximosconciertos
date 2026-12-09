@@ -2,10 +2,10 @@
  "artista": "Hombres G",
  "slug": "hombres-g",
  "gira": "Los mejores años de nuestra vida",
- "revisado": "2026-12-06",
+ "revisado": "2026-12-09",
  "fuente": "https://www.livenation.es/hombres-g-tickets-adp97297",
  "fuente_nombre": "página de Hombres G en Live Nation, su promotora",
- "nota_2027": "A 4 de octubre de 2026, Live Nation no publica ninguna fecha de Hombres G en España en 2027.",
+ "nota_2027": "A 9 de diciembre de 2026, Live Nation publica una fecha de Hombres G en España en 2027: Madrid, Riyadh Air Metropolitano, 3 de julio («Acojonante»).",
  "fechas": [
   {
    "fecha": "2026-10-04",
@@ -63,6 +63,14 @@
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "entradas": "https://www.livenation.es/event/hombres-g-los-mejores-a%C3%B1os-de-nuestra-vida-madrid-tickets-edp1637395"
+  },
+  {
+   "fecha": "2027-07-03",
+   "hora": "20:30",
+   "ciudad": "Madrid",
+   "recinto": "Riyadh Air Metropolitano",
+   "entradas": "https://www.livenation.es/event/hombres-g-acojonante-madrid-tickets-edp1719369",
+   "gira": "Acojonante"
   }
  ],
  "tipo": "MusicGroup",
@@ -71,7 +79,8 @@
   "patron": "edp(\\d+)",
   "huella": [
    "1637395",
-   "1637402"
+   "1637402",
+   "1719369"
   ]
  }
 }

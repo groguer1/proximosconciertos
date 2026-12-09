@@ -1,34 +1,7 @@
-// Generado por actualizar.py el 2026-12-07. No editar a mano.
+// Generado por actualizar.py el 2026-12-09. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-09",
  "eventos": [
-  {
-   "titulo": "Nuevas Mutaciones Tour 2026 - Bunbury",
-   "fecha": "2026-12-07T20:30:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/",
-   "entradas": "https://www.roigarena.com/es/event/nuevas-mutaciones-tour-2026-20261207/tickets/",
-   "agotado": false
-  },
-  {
-   "titulo": "Miguel Ríos - Fin de gira El último Vals",
-   "fecha": "2026-12-08T19:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/miguel-rios-fin-de-gira-el-ultimo-vals/8-12-2026/19:30",
-   "entradas": "https://entradas.baila.fm/baila/select/3043437",
-   "agotado": false
-  },
-  {
-   "titulo": "Jay Wheeler",
-   "fecha": "2026-12-08T20:30:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/jay-wheeler-20261208/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3045384?hl=es-ES",
-   "agotado": false
-  },
   {
    "titulo": "Jowell & Randy - 3D",
    "fecha": "2026-12-10T20:00:00",
@@ -516,6 +489,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "C Marí",
+   "fecha": "2027-01-28T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/c-mari-20270128/",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Sidecars - Gira presentación Everest",
    "fecha": "2027-01-29T20:30:00",
    "ciudad": "Madrid",
@@ -773,7 +755,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/los-zigarros-20270227/",
-   "entradas": "https://www.roigarena.com/es/event/los-zigarros-20270227/tickets/",
+   "entradas": "https://www.notikumi.com/channel/cultura-rock-management/2027/2/27/los-zigarros-en-valencia",
    "agotado": false
   },
   {
@@ -1245,6 +1227,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Arjona - Lo que el seco no dijo",
+   "fecha": "2027-05-12",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/arjona-lo-que-el-seco-no-dijo/12-5-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "The World of Hans Zimmer - A New Dimension 2027",
    "fecha": "2027-05-14T20:00:00",
    "ciudad": "Madrid",
@@ -1543,11 +1534,11 @@ window.AGENDA = {
   },
   {
    "titulo": "Discoteca de los 80s",
-   "fecha": "2027-07-24",
+   "fecha": "2027-07-24T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/discoteca-de-los-80s/24-7-2027/00:00",
-   "entradas": null,
+   "info": "https://www.movistararena.es/programacion/evento/discoteca-de-los-80s/24-7-2027/21:00",
+   "entradas": "https://tickets.baila.fm/discoteca-de-los-80-2027-24-jul-madrid-entradas",
    "agotado": false
   },
   {
