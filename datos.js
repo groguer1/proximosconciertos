@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-09. No editar a mano.
+// Generado por actualizar.py el 2026-12-10. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "eventos": [
   {
    "titulo": "Jowell & Randy - 3D",
@@ -53,7 +53,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261212/",
-   "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/2680341?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -494,7 +494,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/c-mari-20270128/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3097388?hl=es-ES",
    "agotado": false
   },
   {
@@ -512,7 +512,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/albert-pla-20270129/",
-   "entradas": "https://www.roigarena.com/es/event/albert-pla-20270129/tickets/",
+   "entradas": "https://feverup.com/m/645829",
    "agotado": false
   },
   {
@@ -759,7 +759,16 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "Mala Conducta 007: John Põ + Vreno Yg",
+   "titulo": "Supersubmarina- El despertar de los bichos",
+   "fecha": "2027-03-02",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/supersubmarina-el-despertar-de-los-bichos/2-3-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Mala Conducta 007: John Põ + Vreno Yg + Uru",
    "fecha": "2027-03-04T19:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
@@ -1228,10 +1237,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Arjona - Lo que el seco no dijo",
-   "fecha": "2027-05-12",
+   "fecha": "2027-05-12T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/arjona-lo-que-el-seco-no-dijo/12-5-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/arjona-lo-que-el-seco-no-dijo/12-5-2027/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -1540,6 +1549,24 @@ window.AGENDA = {
    "info": "https://www.movistararena.es/programacion/evento/discoteca-de-los-80s/24-7-2027/21:00",
    "entradas": "https://tickets.baila.fm/discoteca-de-los-80-2027-24-jul-madrid-entradas",
    "agotado": false
+  },
+  {
+   "titulo": "Pimpinela - Leyendas Tour",
+   "fecha": "2027-07-25T20:30:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/pimpinela-leyendas-tour/25-7-2027/20:30",
+   "entradas": "https://tickets.baila.fm/pimpinela-25-jul-madrid-entradas",
+   "agotado": false
+  },
+  {
+   "titulo": "Ultraligera - Lapsus Tour",
+   "fecha": "2027-09-07T20:45:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/ultraligera-lapsus-tour",
+   "entradas": null,
+   "agotado": true
   },
   {
    "titulo": "Ultraligera - Lapsus Tour",
