@@ -2,10 +2,10 @@
  "artista": "Vetusta Morla",
  "slug": "vetusta-morla",
  "gira": "Gira de Vuelta Canciones de Ida",
- "revisado": "2026-12-04",
+ "revisado": "2026-12-11",
  "fuente": "https://www.vetustamorla.com/gira/",
  "fuente_nombre": "web oficial de Vetusta Morla",
- "nota_2027": "Sí. A 27 de noviembre de 2026, la web oficial de Vetusta Morla anuncia dieciséis fechas en 2027, casi todas en festivales: SanSan (Benicàssim), Toledo Beat, Vive Linares, Tarraco Arena (Tarragona), Ouren Sound Fest, Stone & Music (Mérida), Antorchas (Albacete), Gran Reserva (Calahorra), Cruïlla (Barcelona), BBK Live (Bilbao), PortAmérica, Santander Music, Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña) y Cordobita Fest (Córdoba). En los festivales de varios días, el día de su actuación aún no está publicado.",
+ "nota_2027": "Sí. A 11 de diciembre de 2026, la web oficial de Vetusta Morla anuncia diecinueve fechas en 2027, casi todas en festivales: SanSan Festival (Benicàssim), Vive Linares, Toledo Beat, Tarraco Arena (Tarragona), Ouren Sound Fest (Ourense), Stone & Music Festival (Mérida), Icónica Fest (Sevilla), Antorchas Festival (Albacete), Gran Reserva Festival (Calahorra), Cruïlla Festival (Barcelona), Bilbao BBK Live, Festival PortAmérica (Portas), Low Festival (Torrevieja), Santander Music, Festival Mediterránea (Gandía), Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña) y Cordobita Fest (Córdoba). En los festivales de varios días, el día de su actuación aún no está publicado.",
  "fechas": [
   {
    "fecha": "2026-10-09",
@@ -139,6 +139,14 @@
    "ficha": "https://www.vetustamorla.com/gira/merida-stone-music-festival-2027/"
   },
   {
+   "fecha": "2027-06-06",
+   "hora": "",
+   "ciudad": "Sevilla",
+   "recinto": "Icónica Fest",
+   "entradas": "https://iconicafest.com",
+   "ficha": "https://www.vetustamorla.com/gira/sevilla-iconica-fest-2027/"
+  },
+  {
    "fecha": "2027-06-17",
    "hora": "",
    "ciudad": "Albacete",
@@ -263,6 +271,7 @@
    "ourense-ouren-sound-fest-2027",
    "portas-festival-portamerica-2027",
    "santander-santander-music-2027",
+   "sevilla-iconica-fest-2027",
    "tarragona-tarraco-arena-2027",
    "toledo-toledo-beat-2027",
    "torrevieja-low-festival-2027"

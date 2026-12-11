@@ -1,25 +1,7 @@
-// Generado por actualizar.py el 2026-12-10. No editar a mano.
+// Generado por actualizar.py el 2026-12-11. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "eventos": [
-  {
-   "titulo": "Jowell & Randy - 3D",
-   "fecha": "2026-12-10T20:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/jowell-y-randy-3d/10-12-2026/20:00",
-   "entradas": "https://tickets.baila.fm/jowel-randy-3d-madrid-2026",
-   "agotado": false
-  },
-  {
-   "titulo": "Gira 25 aniversario ¿Qué pides tú? - Alex Ubago",
-   "fecha": "2026-12-10T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/alex-ubago-20261210/",
-   "entradas": "https://www.ticketmaster.es/event/alex-ubago-entradas/726163094",
-   "agotado": false
-  },
   {
    "titulo": "Hombres G- Gira 2026 Los Mejores Años de Nuestra Vida",
    "fecha": "2026-12-11T21:00:00",
@@ -876,6 +858,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "La Noche de CADENA 100 2027",
+   "fecha": "2027-03-20",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/la-noche-de-cadena-100-2027/20-3-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Rubén Simeó - Partita Zero",
    "fecha": "2027-03-20T21:00:00",
    "ciudad": "Valencia",
@@ -1240,9 +1231,18 @@ window.AGENDA = {
    "fecha": "2027-05-12T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/arjona-lo-que-el-seco-no-dijo/12-5-2027/20:30",
+   "info": "https://www.movistararena.es/programacion/evento/arjona-lo-que-el-seco-no-dijo",
    "entradas": null,
-   "agotado": false
+   "agotado": true
+  },
+  {
+   "titulo": "Arjona - Lo que el seco no dijo",
+   "fecha": "2027-05-13T20:30:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/arjona-lo-que-el-seco-no-dijo",
+   "entradas": null,
+   "agotado": true
   },
   {
    "titulo": "The World of Hans Zimmer - A New Dimension 2027",
@@ -1642,11 +1642,11 @@ window.AGENDA = {
   },
   {
    "titulo": "Pablo Alborán - TOUR SINFØNICO 2027",
-   "fecha": "2027-10-16",
+   "fecha": "2027-10-16T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/pablo-alboran-tour-sinfonico-2027/16-10-2027/00:00",
-   "entradas": null,
+   "info": "https://www.movistararena.es/programacion/evento/pablo-alboran-tour-sinfonico-2027/16-10-2027/20:30",
+   "entradas": "https://tickets.baila.fm/pablo-alboran-tour-sinfonico-2027-16-oct-madrid-entradas",
    "agotado": false
   },
   {
@@ -1665,6 +1665,15 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/il-volo-world-tour-2026-2027/26-10-2027/20:30",
    "entradas": "https://entradas.baila.fm/baila/select/2671348",
+   "agotado": false
+  },
+  {
+   "titulo": "La Fuga",
+   "fecha": "2027-10-29",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/la-fuga-20271029/",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1845,6 +1854,15 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/pecos-concierto-para-una-despedida/26-12-2027/20:30",
    "entradas": "https://tickets.baila.fm/pecos-2027-26-dic-madrid-entradas",
+   "agotado": false
+  },
+  {
+   "titulo": "La Fuga - 30 años P'aquí p'allá",
+   "fecha": "2027-12-28",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/la-fuga-30-anos-paqui-palla/28-12-2027/00:00",
+   "entradas": null,
    "agotado": false
   },
   {
