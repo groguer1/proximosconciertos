@@ -88,6 +88,7 @@ def pagina(a):
                  else f"{a['artista']} · {a['gira']} en {f['ciudad']}"),
         "startDate": f"{f['fecha']}T{f['hora']}:00" if f.get("hora") else f["fecha"],
         **({"endDate": f["fecha_fin"]} if f.get("fecha_fin") else {}),
+        **({"endDate": f["fecha_fin"]} if f.get("fecha_fin") else {}),
         "description": (f"{a['artista']} en {f['recinto']} ({f['ciudad']}), festival del {dias_corto(f)} de {f['fecha'][:4]}; "
                         f"el día de su actuación está por confirmar. Fechas verificadas en la {a['fuente_nombre']}."
                         if f.get("fecha_fin") else

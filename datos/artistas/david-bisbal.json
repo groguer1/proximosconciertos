@@ -2,7 +2,7 @@
  "artista": "David Bisbal",
  "slug": "david-bisbal",
  "gira": "Tour Eternos España 2027",
- "revisado": "2026-12-05",
+ "revisado": "2026-12-12",
  "fuente": "https://tienda.davidbisbal.com/pages/tour-eternos-espana-2027",
  "fuente_nombre": "web oficial de David Bisbal",
  "fechas": [
@@ -11,7 +11,8 @@
    "hora": "21:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
-   "entradas": "https://tienda.davidbisbal.com/pages/22-de-mayo-2027-roig-arena-valencia"
+   "entradas": "https://tienda.davidbisbal.com/pages/22-de-mayo-2027-roig-arena-valencia",
+   "nota": "Lista de espera en la web oficial (12/12/2026)"
   },
   {
    "fecha": "2027-05-28",
@@ -53,7 +54,8 @@
    "hora": "",
    "ciudad": "Murcia",
    "recinto": "Plaza de Toros de Murcia",
-   "entradas": "https://tienda.davidbisbal.com/pages/19-de-junio-2027-plaza-de-toros-murcia"
+   "entradas": "https://tienda.davidbisbal.com/pages/19-de-junio-2027-plaza-de-toros-murcia",
+   "nota": "Lista de espera en la web oficial (12/12/2026)"
   },
   {
    "fecha": "2027-06-22",

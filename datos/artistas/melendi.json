@@ -2,10 +2,10 @@
   "artista": "Melendi",
   "slug": "melendi",
   "gira": "Pop Rock Tour",
-  "revisado": "2026-12-05",
+  "revisado": "2026-12-12",
   "fuente": "https://www.melendioficial.com/conciertos/",
   "fuente_nombre": "web oficial de Melendi",
-  "nota_2027": "A 6 de noviembre de 2026, la web oficial de Melendi publica diez fechas en España en 2027 (de Avilés el 8 de mayo a Chiclana el 13 de agosto), sin hora todavía.",
+  "nota_2027": "A 12 de diciembre de 2026, la web oficial de Melendi y la del festival Polar Sound publican 15 citas en España en 2027, de Baqueira-Beret (12-13 de marzo) a Almería (28 de agosto).",
   "fechas": [
     {
       "fecha": "2026-10-10",
@@ -142,6 +142,15 @@
       "recinto": "Movistar Arena",
       "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/2680519?hl=es-ES",
       "ficha": "https://www.melendioficial.com/event/madrid-3/"
+    },
+    {
+      "fecha": "2027-03-12",
+      "ciudad": "Baqueira-Beret",
+      "recinto": "Polar Sound (festival, 12 y 13 de marzo)",
+      "entradas": "https://polarsound.es/",
+      "ficha": "https://polarsound.es/",
+      "nota": "Cartel confirmado por el festival; el día de su actuación, sin anunciar (12/12/2026)",
+      "fecha_fin": "2027-03-13"
     },
     {
       "fecha": "2027-05-08",

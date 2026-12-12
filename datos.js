@@ -1,34 +1,7 @@
-// Generado por actualizar.py el 2026-12-11. No editar a mano.
+// Generado por actualizar.py el 2026-12-12. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "eventos": [
-  {
-   "titulo": "Hombres G- Gira 2026 Los Mejores Años de Nuestra Vida",
-   "fecha": "2026-12-11T21:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida/11-12-2026/21:00",
-   "entradas": null,
-   "agotado": true
-  },
-  {
-   "titulo": "Love Of Lesbian",
-   "fecha": "2026-12-11T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/Love-of-lesbian-20261211/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/2987259?hl=es-ES",
-   "agotado": false
-  },
-  {
-   "titulo": "Una mudanza tour - Hens",
-   "fecha": "2026-12-11T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/hens-20261211/",
-   "entradas": "https://www.enterticket.es/es/eventos/concierto-hens-en-valencia-644613",
-   "agotado": false
-  },
   {
    "titulo": "Pop Rock Tour - Melendi",
    "fecha": "2026-12-12T20:30:00",
@@ -759,7 +732,7 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "Mala Conducta 007: L0rna + TK MAMI",
+   "titulo": "Mala Conducta 007: L0rna + TK MAMI + AmoryOdio",
    "fecha": "2027-03-05T19:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",

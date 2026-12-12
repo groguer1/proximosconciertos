@@ -2,7 +2,7 @@
  "artista": "Hombres G",
  "slug": "hombres-g",
  "gira": "Los mejores años de nuestra vida",
- "revisado": "2026-12-09",
+ "revisado": "2026-12-12",
  "fuente": "https://www.livenation.es/hombres-g-tickets-adp97297",
  "fuente_nombre": "página de Hombres G en Live Nation, su promotora",
  "nota_2027": "A 9 de diciembre de 2026, Live Nation publica una fecha de Hombres G en España en 2027: Madrid, Riyadh Air Metropolitano, 3 de julio («Acojonante»).",
@@ -79,7 +79,6 @@
   "patron": "edp(\\d+)",
   "huella": [
    "1637395",
-   "1637402",
    "1719369"
   ]
  }
