@@ -1,34 +1,7 @@
-// Generado por actualizar.py el 2026-12-12. No editar a mano.
+// Generado por actualizar.py el 2026-12-13. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "eventos": [
-  {
-   "titulo": "Pop Rock Tour - Melendi",
-   "fecha": "2026-12-12T20:30:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261212/",
-   "entradas": null,
-   "agotado": false
-  },
-  {
-   "titulo": "ELLAR - Sofía Ellar",
-   "fecha": "2026-12-12T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/sofia-ellar-20261212/",
-   "entradas": "https://www.notikumi.com/channel/grey-coda-s-l/2026/12/12/concierto-de-sofia-ellar-en-valencia-2026",
-   "agotado": false
-  },
-  {
-   "titulo": "Hombres G- Gira 2026 Los Mejores Años de Nuestra Vida",
-   "fecha": "2026-12-12T21:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/hombres-g-gira-2026-los-mejores-anos-de-nuestra-vida/12-12-2026/21:00",
-   "entradas": null,
-   "agotado": true
-  },
   {
    "titulo": "Jay Wheeler - La Voz Favorita World Tour",
    "fecha": "2026-12-13T20:30:00",
@@ -44,7 +17,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261213/",
-   "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/2708206?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
