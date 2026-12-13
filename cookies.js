@@ -6,7 +6,6 @@
  * Cómo funciona: el bloque del <head> de cada página declara Consent Mode v2 con todo
  * DENEGADO antes de cargar gtag.js, así que Analytics arranca sin cookies. Aquí solo se
  * pinta el aviso y, según lo que elija el visitante, se actualiza el consentimiento.
- * Copiado de davidmateos.com/cookie-consent.js (13/08/2026), sin la parte de anuncios.
  */
 (function () {
   'use strict';
