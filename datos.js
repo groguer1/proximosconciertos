@@ -1,25 +1,7 @@
-// Generado por actualizar.py el 2026-12-13. No editar a mano.
+// Generado por actualizar.py el 2026-12-14. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "eventos": [
-  {
-   "titulo": "Jay Wheeler - La Voz Favorita World Tour",
-   "fecha": "2026-12-13T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/jay-wheeler-la-voz-favorita-world-tour/13-12-2026/20:30",
-   "entradas": "https://www.ticketmaster.es/event/1155605421?subchannel_id=43&brand=base_mb_es",
-   "agotado": false
-  },
-  {
-   "titulo": "Pop Rock Tour - Melendi",
-   "fecha": "2026-12-13T20:30:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/melendi-pop-rock-tour-20261213/",
-   "entradas": null,
-   "agotado": false
-  },
   {
    "titulo": "The Trouble With The Truth Tour - Macy Gray",
    "fecha": "2026-12-15T21:00:00",
@@ -696,6 +678,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Gilberto Santarrosa- La Media Vuelta World Tour 2027",
+   "fecha": "2027-03-04",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/gilberto-santarrosa-la-media-vuelta-world-tour-2027/4-3-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Mala Conducta 007: John Põ + Vreno Yg + Uru",
    "fecha": "2027-03-04T19:00:00",
    "ciudad": "Valencia",
@@ -966,6 +957,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Chino y Nacho - En concierto",
+   "fecha": "2027-04-13T20:15:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/chino-y-nacho-en-concierto/13-4-2027/20:15",
+   "entradas": "https://tickets.baila.fm/chino-nacho-marko-madrid-13-abr-madrid-entradas-2027",
+   "agotado": false
+  },
+  {
    "titulo": "Quevedo - El Baifo Tour 2027",
    "fecha": "2027-04-14T20:30:00",
    "ciudad": "Madrid",
@@ -1227,6 +1227,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Diego 900",
+   "fecha": "2027-05-16T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/diego-900-20270516/",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Quevedo - El Baifo Tour 2027",
    "fecha": "2027-05-17T20:30:00",
    "ciudad": "Madrid",
@@ -1341,6 +1350,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/Pablo-lopez-20270527/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/select/3019952?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Ricardo Arjona",
+   "fecha": "2027-05-28",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/ricardo-arjona-20270528/",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1614,15 +1632,6 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "La Fuga",
-   "fecha": "2027-10-29",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/la-fuga-20271029/",
-   "entradas": null,
-   "agotado": false
-  },
-  {
    "titulo": "Hijos de la Ruina - Fin de gira 2027",
    "fecha": "2027-10-29T20:00:00",
    "ciudad": "Madrid",
@@ -1630,6 +1639,15 @@ window.AGENDA = {
    "info": "https://www.movistararena.es/programacion/evento/hijos-de-la-ruina-fin-de-gira-2027/29-10-2027/20:00",
    "entradas": null,
    "agotado": true
+  },
+  {
+   "titulo": "La Fuga",
+   "fecha": "2027-10-29T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/la-fuga-20271029/",
+   "entradas": null,
+   "agotado": false
   },
   {
    "titulo": "Lucho RK - Sordo de un pie Tour",

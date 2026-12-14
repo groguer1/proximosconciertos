@@ -2,10 +2,10 @@
  "artista": "Vetusta Morla",
  "slug": "vetusta-morla",
  "gira": "Gira de Vuelta Canciones de Ida",
- "revisado": "2026-12-11",
+ "revisado": "2026-12-14",
  "fuente": "https://www.vetustamorla.com/gira/",
  "fuente_nombre": "web oficial de Vetusta Morla",
- "nota_2027": "Sí. A 11 de diciembre de 2026, la web oficial de Vetusta Morla anuncia diecinueve fechas en 2027, casi todas en festivales: SanSan Festival (Benicàssim), Vive Linares, Toledo Beat, Tarraco Arena (Tarragona), Ouren Sound Fest (Ourense), Stone & Music Festival (Mérida), Icónica Fest (Sevilla), Antorchas Festival (Albacete), Gran Reserva Festival (Calahorra), Cruïlla Festival (Barcelona), Bilbao BBK Live, Festival PortAmérica (Portas), Low Festival (Torrevieja), Santander Music, Festival Mediterránea (Gandía), Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña) y Cordobita Fest (Córdoba). En los festivales de varios días, el día de su actuación aún no está publicado.",
+ "nota_2027": "Sí. A 14 de diciembre de 2026, la web oficial de Vetusta Morla anuncia veinte fechas en 2027, casi todas en festivales: SanSan Festival (Benicàssim), Vive Linares, Toledo Beat, Tarraco Arena (Tarragona), Ouren Sound Fest (Ourense), Stone & Music Festival (Mérida), Icónica Fest (Sevilla), Antorchas Festival (Albacete), Gran Reserva Festival (Calahorra), Cruïlla Festival (Barcelona), Bilbao BBK Live, Festival PortAmérica (Portas), Low Festival (Torrevieja), Santander Music, Festival Mediterránea (Gandía), Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña), Cordobita Fest (Córdoba) y Ciclo ZAE (Armilla, Granada). En los festivales de varios días, el día de su actuación aún no está publicado.",
  "fechas": [
   {
    "fecha": "2026-10-09",
@@ -249,6 +249,14 @@
    "recinto": "Cordobita Fest",
    "entradas": "",
    "ficha": "https://www.vetustamorla.com/gira/cordoba-cordobita-fest-2027/"
+  },
+  {
+   "fecha": "2027-10-02",
+   "hora": "",
+   "ciudad": "Armilla",
+   "recinto": "Ciclo ZAE",
+   "entradas": "",
+   "ficha": "https://www.vetustamorla.com/gira/granada-ciclo-zae-2027/"
   }
  ],
  "tipo": "MusicGroup",
@@ -266,6 +274,7 @@
    "calahorra-gran-reserva-festival-2027",
    "cordoba-cordobita-fest-2027",
    "gandia-festival-mediterranea-2027",
+   "granada-ciclo-zae-2027",
    "linares-vive-linares-2027",
    "merida-stone-music-festival-2027",
    "ourense-ouren-sound-fest-2027",
