@@ -21,14 +21,16 @@
    "hora": "21:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
-   "entradas": "https://feverup.com/m/476599"
+   "entradas": "https://feverup.com/m/476599",
+   "afiliado": "https://fever.pxf.io/en6NeZ"
   },
   {
    "fecha": "2026-11-28",
    "hora": "",
    "ciudad": "Barcelona",
    "recinto": "Palau Sant Jordi",
-   "entradas": "https://feverup.com/m/398962"
+   "entradas": "https://feverup.com/m/398962",
+   "afiliado": "https://fever.pxf.io/k4mW9v"
   },
   {
    "fecha": "2026-12-12",
@@ -42,7 +44,8 @@
    "hora": "",
    "ciudad": "Bilbao",
    "recinto": "Bizkaia Arena BEC!",
-   "entradas": "https://feverup.com/m/274925"
+   "entradas": "https://feverup.com/m/274925",
+   "afiliado": "https://fever.pxf.io/5kVnyD"
   },
   {
    "fecha": "2027-01-08",

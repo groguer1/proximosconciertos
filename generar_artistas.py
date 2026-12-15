@@ -76,7 +76,7 @@ def pagina(a):
     <strong>{e(f['ciudad'])}{f' <em class="tag-{estado}">{etiqueta}</em>' if etiqueta else ''}</strong>
     <span>{e(f['recinto'])} · {(f"Festival del {dias_corto(f)} de {d.year} · día de {e(a['artista'])} por confirmar" if rango else fecha_larga(d).capitalize() + " · " + (e(hora) + ' h' if hora else 'hora por confirmar'))}{gira_f}</span>
   </div>
-  <a class="btn" href="{e(destino)}" target="_blank" rel="noopener nofollow">{boton}</a>
+  <a class="btn" href="{e(f.get('afiliado') or destino)}" target="_blank" rel="noopener {'sponsored' if f.get('afiliado') else 'nofollow'}">{boton}</a>
 </li>""")
 
     resumen = "".join(
@@ -215,7 +215,7 @@ footer{{margin-top:56px;border-top:1px solid var(--line);padding:24px 0 40px;col
   <h2>Preguntas frecuentes</h2>
   {''.join(f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in faq)}
 
-  <p class="aviso">Próximos Conciertos no vende entradas. Los botones llevan a la venta que enlaza la propia {e(a['fuente_nombre'])}. Las fechas y los horarios pueden cambiar: confírmalos allí antes de comprar.</p>
+  <p class="aviso">Próximos Conciertos no vende entradas. Los botones llevan a la venta que enlaza la propia {e(a['fuente_nombre'])}. Las fechas y los horarios pueden cambiar: confírmalos allí antes de comprar.{' Algunos botones son enlaces de afiliado: si compras a través de ellos, Próximos Conciertos puede recibir una comisión, sin que a ti te cueste más.' if any(f.get('afiliado') for f in a['fechas']) else ''}</p>
 </main>
 <footer><div class="wrap">Próximos Conciertos · Agenda de conciertos en España. Datos de fuentes oficiales, revisados a mano. · <a href="../contacto.html">Contacto</a> · <a href="../aviso-legal.html">Aviso legal</a> · <a href="../privacidad.html">Privacidad</a> · <a href="../cookies.html">Cookies</a></div></footer>
 </body>
