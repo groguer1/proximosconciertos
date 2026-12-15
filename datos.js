@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-14. No editar a mano.
+// Generado por actualizar.py el 2026-12-15. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "eventos": [
   {
    "titulo": "The Trouble With The Truth Tour - Macy Gray",
@@ -278,7 +278,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/sergio-dalma-20270116/",
-   "entradas": "https://tickets.oneboxtds.com/girasergiodalma/select/2639757?viewCode=Vista_Principal",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -287,7 +287,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/tini-futttura-20270119/",
-   "entradas": "https://www.roigarena.com/es/event/tini-futttura-20270119/tickets/",
+   "entradas": "https://www.ticketmaster.es/event/tini-entradas/1084378858",
    "agotado": false
   },
   {
@@ -305,7 +305,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/tini-futttura-20270120/",
-   "entradas": "https://www.roigarena.com/es/event/tini-futttura-20270120/tickets/",
+   "entradas": "https://www.ticketmaster.es/event/tini-entradas/448117752",
    "agotado": false
   },
   {
@@ -665,7 +665,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/los-zigarros-20270227/",
-   "entradas": "https://www.notikumi.com/channel/cultura-rock-management/2027/2/27/los-zigarros-en-valencia",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -693,6 +693,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/john-po-20270304/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/select/3065410?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Gilberto Santa Rosa",
+   "fecha": "2027-03-05",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/gilberto-santa-rosa-20270305/",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1160,8 +1169,8 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/sin-bandera-escenas-tour/9-5-2027/20:30",
-   "entradas": "https://tickets.baila.fm/sin-bandera-09-may-2027-madrid-entradas",
-   "agotado": false
+   "entradas": null,
+   "agotado": true
   },
   {
    "titulo": "The World of Hans Zimmer A New Dimension",
@@ -1232,7 +1241,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/diego-900-20270516/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3103464?hl=es-ES",
    "agotado": false
   },
   {
@@ -1632,6 +1641,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Jean Michel Jarre - OXYGÈNE & BEYOND Tour 2027",
+   "fecha": "2027-10-27T20:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/jean-michel-jarre-oxygene-y-beyond-tour-2027/27-10-2027/20:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Hijos de la Ruina - Fin de gira 2027",
    "fecha": "2027-10-29T20:00:00",
    "ciudad": "Madrid",
@@ -1665,6 +1683,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/il-volo-world-tour-2026-2027-20271031/",
    "entradas": "https://www.roigarena.com/es/event/il-volo-world-tour-2026-2027-20271031/tickets/",
+   "agotado": false
+  },
+  {
+   "titulo": "Vanesa Martín - Tour 2027",
+   "fecha": "2027-11-06",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/vanesa-martin-tour-2027/6-11-2027/00:00",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1822,10 +1849,10 @@ window.AGENDA = {
   },
   {
    "titulo": "La Fuga - 30 años P'aquí p'allá",
-   "fecha": "2027-12-28",
+   "fecha": "2027-12-28T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/la-fuga-30-anos-paqui-palla/28-12-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/la-fuga-30-anos-paqui-palla/28-12-2027/20:30",
    "entradas": null,
    "agotado": false
   },
