@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-15. No editar a mano.
+// Generado por actualizar.py el 2026-12-16. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "eventos": [
-  {
-   "titulo": "The Trouble With The Truth Tour - Macy Gray",
-   "fecha": "2026-12-15T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/macy-gray-the-trouble-with-the-truth-tour-20261215/",
-   "entradas": "https://www.notikumi.com/channel/tranquilo-musica/2026/12/15/macy-gray-the-trouble-with-the-truth-tour",
-   "agotado": false
-  },
   {
    "titulo": "Raya Real - Con Alegría",
    "fecha": "2026-12-16T20:30:00",
@@ -557,7 +548,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/barry-b-20270212/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3054731?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -575,7 +566,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/barryb-20270213/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3041916?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -625,10 +616,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Kaze",
-   "fecha": "2027-02-23",
+   "fecha": "2027-02-23T20:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/kaze/23-2-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/kaze/23-2-2027/20:00",
    "entradas": "https://entradas.baila.fm/baila/select/2613110",
    "agotado": false
   },
@@ -670,12 +661,12 @@ window.AGENDA = {
   },
   {
    "titulo": "Supersubmarina- El despertar de los bichos",
-   "fecha": "2027-03-02",
+   "fecha": "2027-03-02T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/supersubmarina-el-despertar-de-los-bichos/2-3-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/supersubmarina-el-despertar-de-los-bichos/2-3-2027/20:30",
    "entradas": null,
-   "agotado": false
+   "agotado": true
   },
   {
    "titulo": "Gilberto Santarrosa- La Media Vuelta World Tour 2027",
@@ -805,10 +796,10 @@ window.AGENDA = {
   },
   {
    "titulo": "La Noche de CADENA 100 2027",
-   "fecha": "2027-03-20",
+   "fecha": "2027-03-20T20:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/la-noche-de-cadena-100-2027/20-3-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/la-noche-de-cadena-100-2027/20-3-2027/20:00",
    "entradas": null,
    "agotado": false
   },
@@ -1110,6 +1101,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "YSY A - A la carta",
+   "fecha": "2027-05-02T21:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/ysy-a-a-la-carta/2-5-2027/21:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Harlem Globetrotters - Rivales Gira 2027",
    "fecha": "2027-05-03T19:00:00",
    "ciudad": "Madrid",
@@ -1407,6 +1407,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Milo J - LVEMC TOUR 2027",
+   "fecha": "2027-06-23",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/23-6-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "David Bisbal - Tour Eternos 2027",
    "fecha": "2027-07-01T21:00:00",
    "ciudad": "Madrid",
@@ -1569,6 +1578,33 @@ window.AGENDA = {
    "agotado": true
   },
   {
+   "titulo": "Dellafuente - Música Folklórica Atemporal",
+   "fecha": "2027-09-17",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Dellafuente - Música Folklórica Atemporal",
+   "fecha": "2027-09-18",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Dellafuente - Música Folklórica Atemporal",
+   "fecha": "2027-09-19",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Deacon Blue",
    "fecha": "2027-09-24T20:00:00",
    "ciudad": "Valencia",
@@ -1584,6 +1620,15 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/marlena/1-10-2027/21:00",
    "entradas": "https://tickets.baila.fm/marlena-madrid-gira-2027",
+   "agotado": false
+  },
+  {
+   "titulo": "Merche",
+   "fecha": "2027-10-02",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/merche-20271002/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3102321?hl=es-ES",
    "agotado": false
   },
   {
@@ -1687,10 +1732,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Vanesa Martín - Tour 2027",
-   "fecha": "2027-11-06",
+   "fecha": "2027-11-06T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/vanesa-martin-tour-2027/6-11-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/vanesa-martin-tour-2027/6-11-2027/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -1853,7 +1898,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/la-fuga-30-anos-paqui-palla/28-12-2027/20:30",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/la-fuga-30-anos-p-aqui-p-alla-28-dic-madrid-entradas-2027",
    "agotado": false
   },
   {
@@ -1872,6 +1917,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/andre-rieu-20280121/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/select/3073900?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Samuraï",
+   "fecha": "2028-02-19T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/samurai-el-rastro-del-amarre-20280219/",
+   "entradas": null,
    "agotado": false
   },
   {
