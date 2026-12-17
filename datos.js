@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-16. No editar a mano.
+// Generado por actualizar.py el 2026-12-17. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "eventos": [
-  {
-   "titulo": "Raya Real - Con Alegría",
-   "fecha": "2026-12-16T20:30:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/raya-real-20261216/",
-   "entradas": null,
-   "agotado": false
-  },
   {
    "titulo": "Japan Sound Quest",
    "fecha": "2026-12-18T18:00:00",
@@ -269,7 +260,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/sergio-dalma-20270116/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/girasergiodalma/select/2639757?viewCode=Vista_Principal",
    "agotado": false
   },
   {
@@ -669,7 +660,7 @@ window.AGENDA = {
    "agotado": true
   },
   {
-   "titulo": "Gilberto Santarrosa- La Media Vuelta World Tour 2027",
+   "titulo": "Gilberto Santa Rosa- La Media Vuelta World Tour 2027",
    "fecha": "2027-03-04",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
@@ -692,7 +683,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/gilberto-santa-rosa-20270305/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3111162?hl=es-ES",
    "agotado": false
   },
   {
@@ -800,7 +791,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/la-noche-de-cadena-100-2027/20-3-2027/20:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/la-noche-de-cadena-100-20-mar-madrid-entradas",
    "agotado": false
   },
   {
@@ -855,6 +846,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/cano-anais-tour-2027-20270402/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/events/56177?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Loquillo - Fin de gira 'Corazones Legendarios'",
+   "fecha": "2027-04-03",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/loquillo-fin-de-gira-corazones-legendarios/3-4-2027/00:00",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -937,6 +937,15 @@ window.AGENDA = {
    "info": "https://www.movistararena.es/programacion/evento/quevedo-el-baifo-tour-2027",
    "entradas": null,
    "agotado": true
+  },
+  {
+   "titulo": "Loquillo",
+   "fecha": "2027-04-10T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/loquillo-corazones-legendarios-20270410/",
+   "entradas": null,
+   "agotado": false
   },
   {
    "titulo": "Quevedo - El Baifo Tour 2027",
@@ -1367,7 +1376,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/ricardo-arjona-20270528/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3108167?hl=es-ES",
    "agotado": false
   },
   {
@@ -1408,10 +1417,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Milo J - LVEMC TOUR 2027",
-   "fecha": "2027-06-23",
+   "fecha": "2027-06-23T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/23-6-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/23-6-2027/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -1524,6 +1533,24 @@ window.AGENDA = {
    "agotado": true
   },
   {
+   "titulo": "Marc Anthony",
+   "fecha": "2027-07-20",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/marc-anthony-en-valencia-20270720/",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Marc Anthony - The Last Dance World Tour 2027",
+   "fecha": "2027-07-22",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/marc-anthony-the-last-dance-world-tour-2027/22-7-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Discoteca de los 80s",
    "fecha": "2027-07-24T21:00:00",
    "ciudad": "Madrid",
@@ -1579,7 +1606,7 @@ window.AGENDA = {
   },
   {
    "titulo": "Dellafuente - Música Folklórica Atemporal",
-   "fecha": "2027-09-17",
+   "fecha": "2027-09-17T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
@@ -1588,7 +1615,7 @@ window.AGENDA = {
   },
   {
    "titulo": "Dellafuente - Música Folklórica Atemporal",
-   "fecha": "2027-09-18",
+   "fecha": "2027-09-18T16:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
@@ -1597,7 +1624,25 @@ window.AGENDA = {
   },
   {
    "titulo": "Dellafuente - Música Folklórica Atemporal",
-   "fecha": "2027-09-19",
+   "fecha": "2027-09-18T21:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Dellafuente - Música Folklórica Atemporal",
+   "fecha": "2027-09-19T16:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Dellafuente - Música Folklórica Atemporal",
+   "fecha": "2027-09-19T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/dellafuente-musica-folklorica-atemporal",
@@ -1691,7 +1736,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/jean-michel-jarre-oxygene-y-beyond-tour-2027/27-10-2027/20:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/jean-michel-jarre-en-madrid-2027-27-oct-entradas",
    "agotado": false
   },
   {
@@ -1736,7 +1781,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/vanesa-martin-tour-2027/6-11-2027/20:30",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/vanesa-martin-tour-2027-06-nov-madrid-entradas",
    "agotado": false
   },
   {
@@ -1920,12 +1965,12 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "Samuraï",
+   "titulo": "Samuraï - El rastro del Amarre",
    "fecha": "2028-02-19T21:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/samurai-el-rastro-del-amarre-20280219/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/63178",
    "agotado": false
   },
   {

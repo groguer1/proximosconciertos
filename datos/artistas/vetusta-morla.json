@@ -2,7 +2,7 @@
  "artista": "Vetusta Morla",
  "slug": "vetusta-morla",
  "gira": "Gira de Vuelta Canciones de Ida",
- "revisado": "2026-12-15",
+ "revisado": "2026-12-17",
  "fuente": "https://www.vetustamorla.com/gira/",
  "fuente_nombre": "web oficial de Vetusta Morla",
  "nota_2027": "Sí. A 15 de diciembre de 2026, la web oficial de Vetusta Morla anuncia veintiuna fechas en 2027, casi todas en festivales: SanSan Festival (Benicàssim), Vive Linares, Toledo Beat, Tarraco Arena (Tarragona), Ouren Sound Fest (Ourense), Stone & Music Festival (Mérida), Icónica Fest (Sevilla), Antorchas Festival (Albacete), Gran Reserva Festival (Calahorra), Granca Live Fest (Las Palmas de Gran Canaria), Cruïlla Festival (Barcelona), Bilbao BBK Live, Festival PortAmérica (Portas), Low Festival (Torrevieja), Santander Music, Festival Mediterránea (Gandía), Cooltural Fest (Almería), Bahía Sound (Cádiz), Recorda Fest (A Coruña), Cordobita Fest (Córdoba) y Ciclo ZAE (Armilla, Granada). En los festivales de varios días, el día de su actuación aún no está publicado.",
@@ -200,12 +200,22 @@
    "fecha_fin": "2027-07-10"
   },
   {
-   "fecha": "2027-08-01",
+   "fecha": "2027-07-22",
+   "hora": "",
+   "ciudad": "Málaga",
+   "recinto": "Brisa Festival",
+   "entradas": "https://www.brisafestival.com",
+   "ficha": "https://www.vetustamorla.com/gira/malaga-brisa-festival-2027/",
+   "fecha_fin": "2027-07-24"
+  },
+  {
+   "fecha": "2027-07-30",
    "hora": "",
    "ciudad": "Torrevieja",
    "recinto": "Low Festival",
    "entradas": "https://lowfestival.es",
-   "ficha": "https://www.vetustamorla.com/gira/torrevieja-low-festival-2027/"
+   "ficha": "https://www.vetustamorla.com/gira/torrevieja-low-festival-2027/",
+   "fecha_fin": "2027-08-01"
   },
   {
    "fecha": "2027-08-06",
@@ -286,6 +296,7 @@
    "granada-ciclo-zae-2027",
    "las-palmas-granca-live-fest-2027",
    "linares-vive-linares-2027",
+   "malaga-brisa-festival-2027",
    "merida-stone-music-festival-2027",
    "ourense-ouren-sound-fest-2027",
    "portas-festival-portamerica-2027",
