@@ -2,10 +2,10 @@
   "artista": "Melendi",
   "slug": "melendi",
   "gira": "Pop Rock Tour",
-  "revisado": "2026-12-12",
+  "revisado": "2026-12-19",
   "fuente": "https://www.melendioficial.com/conciertos/",
   "fuente_nombre": "web oficial de Melendi",
-  "nota_2027": "A 12 de diciembre de 2026, la web oficial de Melendi y la del festival Polar Sound publican 15 citas en España en 2027, de Baqueira-Beret (12-13 de marzo) a Almería (28 de agosto).",
+  "nota_2027": "A 19 de diciembre de 2026, la web oficial de Melendi publica 20 citas en España en 2027, de Baqueira-Beret (12-13 de marzo) a Almería (28 de agosto).",
   "fechas": [
     {
       "fecha": "2026-10-10",
@@ -153,6 +153,13 @@
       "fecha_fin": "2027-03-13"
     },
     {
+      "fecha": "2027-05-07",
+      "ciudad": "Avilés",
+      "recinto": "Pabellón de Exposiciones de La Magdalena",
+      "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/3054851",
+      "ficha": "https://www.melendioficial.com/conciertos/"
+    },
+    {
       "fecha": "2027-05-08",
       "ciudad": "Avilés",
       "recinto": "Pabellón de Exposiciones de La Magdalena",
@@ -188,6 +195,21 @@
       "ficha": "https://www.melendioficial.com/conciertos/"
     },
     {
+      "fecha": "2027-06-25",
+      "ciudad": "Santa Cruz de Tenerife",
+      "recinto": "Parking del Palmetum",
+      "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/3111111",
+      "ficha": "https://www.melendioficial.com/conciertos/"
+    },
+    {
+      "fecha": "2027-06-26",
+      "ciudad": "Las Palmas de Gran Canaria",
+      "recinto": "Plaza de la Música",
+      "entradas": "https://www.melendioficial.com/conciertos/",
+      "ficha": "https://www.melendioficial.com/conciertos/",
+      "nota": "Sin enlace de venta en su web a 19/12/2026"
+    },
+    {
       "fecha": "2027-07-09",
       "ciudad": "Sevilla",
       "recinto": "Icónica Occident Sevilla Fest",
@@ -214,6 +236,22 @@
       "recinto": "Área 12 Alicante",
       "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/3055732",
       "ficha": "https://www.melendioficial.com/conciertos/"
+    },
+    {
+      "fecha": "2027-07-24",
+      "ciudad": "A Coruña",
+      "recinto": "Morriña Fest",
+      "entradas": "https://tickets.morrinafestival.com/es/morrina-fest-2027/entrance-tickets",
+      "ficha": "https://www.melendioficial.com/conciertos/"
+    },
+    {
+      "fecha": "2027-07-29",
+      "fecha_fin": "2027-08-01",
+      "ciudad": "Borriana",
+      "recinto": "Arenal Sound (festival, 29 de julio al 1 de agosto)",
+      "entradas": "https://arenalsound.com/",
+      "ficha": "https://www.melendioficial.com/conciertos/",
+      "nota": "En el cartel del festival; el día de su actuación, sin anunciar (19/12/2026)"
     },
     {
       "fecha": "2027-07-30",

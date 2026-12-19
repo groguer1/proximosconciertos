@@ -1,25 +1,7 @@
-// Generado por actualizar.py el 2026-12-17. No editar a mano.
+// Generado por actualizar.py el 2026-12-19. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-19",
  "eventos": [
-  {
-   "titulo": "Japan Sound Quest",
-   "fecha": "2026-12-18T18:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/japan-sound-quest-20261218/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/2924359?hl=es-ES",
-   "agotado": false
-  },
-  {
-   "titulo": "Miguel Poveda - Coplas del Querer Gira 15 Aniversario",
-   "fecha": "2026-12-18T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/miguel-poveda-coplas-del-querer-gira-15-aniversario/18-12-2026/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2688229",
-   "agotado": false
-  },
   {
    "titulo": "Festival Locos por la Música Valencia 2026",
    "fecha": "2026-12-19T17:00:00",
@@ -210,7 +192,7 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "El Día Que Me Olvides Tour - Segunda Fecha - Walls",
+   "titulo": "El Día Que Me Olvides Tour - Walls",
    "fecha": "2027-01-14T20:30:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
@@ -660,21 +642,21 @@ window.AGENDA = {
    "agotado": true
   },
   {
-   "titulo": "Gilberto Santa Rosa- La Media Vuelta World Tour 2027",
-   "fecha": "2027-03-04",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/gilberto-santarrosa-la-media-vuelta-world-tour-2027/4-3-2027/00:00",
-   "entradas": null,
-   "agotado": false
-  },
-  {
    "titulo": "Mala Conducta 007: John Põ + Vreno Yg + Uru",
    "fecha": "2027-03-04T19:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/john-po-20270304/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/select/3065410?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Gilberto Santa Rosa- La Media Vuelta World Tour 2027",
+   "fecha": "2027-03-04T21:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/gilberto-santarrosa-la-media-vuelta-world-tour-2027/4-3-2027/21:00",
+   "entradas": "https://tickets.baila.fm/gilberto-santa-rosa-la-media-vuelta-world-tour-04-mar-madrid-entradas",
    "agotado": false
   },
   {
@@ -849,21 +831,21 @@ window.AGENDA = {
    "agotado": false
   },
   {
-   "titulo": "Loquillo - Fin de gira 'Corazones Legendarios'",
-   "fecha": "2027-04-03",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/loquillo-fin-de-gira-corazones-legendarios/3-4-2027/00:00",
-   "entradas": null,
-   "agotado": false
-  },
-  {
    "titulo": "Lo que guardas te hace volver Tour - El Barrio",
    "fecha": "2027-04-03T20:30:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/el-barrio-20270403/",
    "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "Loquillo - Fin de gira 'Corazones Legendarios'",
+   "fecha": "2027-04-03T20:30:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/loquillo-fin-de-gira-corazones-legendarios/3-4-2027/20:30",
+   "entradas": "https://tickets.baila.fm/loquillo-03-abr-madrid-entradas",
    "agotado": false
   },
   {
@@ -930,6 +912,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Loquillo",
+   "fecha": "2027-04-10T20:30:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/loquillo-corazones-legendarios-20270410/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3111047?hl=es-ES",
+   "agotado": false
+  },
+  {
    "titulo": "Quevedo - El Baifo Tour 2027",
    "fecha": "2027-04-10T20:30:00",
    "ciudad": "Madrid",
@@ -937,15 +928,6 @@ window.AGENDA = {
    "info": "https://www.movistararena.es/programacion/evento/quevedo-el-baifo-tour-2027",
    "entradas": null,
    "agotado": true
-  },
-  {
-   "titulo": "Loquillo",
-   "fecha": "2027-04-10T21:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/loquillo-corazones-legendarios-20270410/",
-   "entradas": null,
-   "agotado": false
   },
   {
    "titulo": "Quevedo - El Baifo Tour 2027",
@@ -1115,7 +1097,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/ysy-a-a-la-carta/2-5-2027/21:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/ysy-a-en-madrid-2027-02-may-entradas",
    "agotado": false
   },
   {
@@ -1380,6 +1362,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "House of Ley presenta 2MANYSDJs + invitados",
+   "fecha": "2027-05-29T17:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/house-of-ley-presenta-2manysdjs-invitados-20270529/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/63130",
+   "agotado": false
+  },
+  {
    "titulo": "Pablo López - HIBAKUSHA TOUR",
    "fecha": "2027-05-31T20:30:00",
    "ciudad": "Madrid",
@@ -1407,6 +1398,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Milo J - LVEMC TOUR 2027",
+   "fecha": "2027-06-21",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/21-6-2027/00:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Queens of the Stone Age",
    "fecha": "2027-06-21T20:30:00",
    "ciudad": "Valencia",
@@ -1422,7 +1422,7 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/23-6-2027/20:30",
    "entradas": null,
-   "agotado": false
+   "agotado": true
   },
   {
    "titulo": "David Bisbal - Tour Eternos 2027",
@@ -1543,10 +1543,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Marc Anthony - The Last Dance World Tour 2027",
-   "fecha": "2027-07-22",
+   "fecha": "2027-07-22T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/marc-anthony-the-last-dance-world-tour-2027/22-7-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/marc-anthony-the-last-dance-world-tour-2027/22-7-2027/21:00",
    "entradas": null,
    "agotado": false
   },
@@ -1917,6 +1917,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/la-pegatina-gira-salas-del-barrio-20271210/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/events/62611",
+   "agotado": false
+  },
+  {
+   "titulo": "Rosana - VAS (Vamos a Star)",
+   "fecha": "2027-12-13T20:30:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/rosana-vas-vamos-a-star/13-12-2027/20:30",
+   "entradas": "https://tickets.baila.fm/rosana-13-dic-madrid-entradas",
    "agotado": false
   },
   {
