@@ -1,25 +1,7 @@
-// Generado por actualizar.py el 2026-12-19. No editar a mano.
+// Generado por actualizar.py el 2026-12-20. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-19",
+ "actualizado": "2026-12-20",
  "eventos": [
-  {
-   "titulo": "Festival Locos por la Música Valencia 2026",
-   "fecha": "2026-12-19T17:00:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/locos-por-la-musica-20261219/",
-   "entradas": "https://www.roigarena.com/es/event/locos-por-la-musica-20261219/tickets/",
-   "agotado": false
-  },
-  {
-   "titulo": "Raphael- Raphaelisimo Tour 2026",
-   "fecha": "2026-12-19T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/raphael-raphaelisimo-tour-2026/19-12-2026/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2446505",
-   "agotado": false
-  },
   {
    "titulo": "Hakuna Group Music - La Gira",
    "fecha": "2026-12-20T20:00:00",
@@ -629,6 +611,15 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/los-zigarros-20270227/",
+   "entradas": null,
+   "agotado": false
+  },
+  {
+   "titulo": "RAMONETS",
+   "fecha": "2027-02-28T12:30:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/ramonets-presenta-sindicat-revolurock-20270228/",
    "entradas": null,
    "agotado": false
   },
