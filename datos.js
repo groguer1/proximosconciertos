@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-20. No editar a mano.
+// Generado por actualizar.py el 2026-12-21. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-20",
+ "actualizado": "2026-12-21",
  "eventos": [
-  {
-   "titulo": "Hakuna Group Music - La Gira",
-   "fecha": "2026-12-20T20:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/hakuna-group-music-la-gira/20-12-2026/20:00",
-   "entradas": "https://tickets.baila.fm/hakuna-en-madrid-2026",
-   "agotado": false
-  },
   {
    "titulo": "Melendi- Pop Rock Tour",
    "fecha": "2026-12-21T20:30:00",
@@ -620,7 +611,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/ramonets-presenta-sindicat-revolurock-20270228/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/63182",
    "agotado": false
   },
   {
