@@ -1,32 +1,14 @@
-// Generado por actualizar.py el 2026-12-21. No editar a mano.
+// Generado por actualizar.py el 2026-12-22. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-21",
+ "actualizado": "2026-12-22",
  "eventos": [
-  {
-   "titulo": "Melendi- Pop Rock Tour",
-   "fecha": "2026-12-21T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/21-12-2026/20:30",
-   "entradas": null,
-   "agotado": false
-  },
-  {
-   "titulo": "Melendi- Pop Rock Tour",
-   "fecha": "2026-12-22T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/22-12-2026/20:30",
-   "entradas": null,
-   "agotado": false
-  },
   {
    "titulo": "Melendi- Pop Rock Tour",
    "fecha": "2026-12-23T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/23-12-2026/20:30",
-   "entradas": null,
+   "entradas": "https://entradas.baila.fm/baila/select/2684688",
    "agotado": false
   },
   {
@@ -103,10 +85,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Carolina Durante- Fin de la aventura",
-   "fecha": "2027-01-08T20:00:00",
+   "fecha": "2027-01-08T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:00",
+   "info": "https://www.movistararena.es/programacion/evento/carolina-durante-fin-de-la-aventura/8-1-2027/20:30",
    "entradas": null,
    "agotado": true
   },
@@ -993,6 +975,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Marlena - Valencia",
+   "fecha": "2027-04-22T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/marlena-valencia-20270422/",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "LOGICALTRAMP – THE SPIRIT OF SUPERTRAMP",
    "fecha": "2027-04-23T21:00:00",
    "ciudad": "Valencia",
@@ -1381,10 +1372,10 @@ window.AGENDA = {
   },
   {
    "titulo": "Milo J - LVEMC TOUR 2027",
-   "fecha": "2027-06-21",
+   "fecha": "2027-06-21T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/21-6-2027/00:00",
+   "info": "https://www.movistararena.es/programacion/evento/milo-j-lvemc-tour-2027/21-6-2027/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -1407,12 +1398,30 @@ window.AGENDA = {
    "agotado": true
   },
   {
+   "titulo": "Los Planetas",
+   "fecha": "2027-06-24T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/los-planetas-20270624/",
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/63265",
+   "agotado": false
+  },
+  {
    "titulo": "David Bisbal - Tour Eternos 2027",
    "fecha": "2027-07-01T21:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/david-bisbal-tour-eternos-2027/1-7-2027/21:00",
    "entradas": "https://tickets.baila.fm/david-bisbal-tour-eternos-madrid-2027",
+   "agotado": false
+  },
+  {
+   "titulo": "John Fogerty",
+   "fecha": "2027-07-01T21:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/john-fogerty-20270701/",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1520,16 +1529,16 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/marc-anthony-en-valencia-20270720/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3112170?hl=es-ES",
    "agotado": false
   },
   {
    "titulo": "Marc Anthony - The Last Dance World Tour 2027",
-   "fecha": "2027-07-22T21:00:00",
+   "fecha": "2027-07-22T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/marc-anthony-the-last-dance-world-tour-2027/22-7-2027/21:00",
-   "entradas": null,
+   "info": "https://www.movistararena.es/programacion/evento/marc-anthony-the-last-dance-world-tour-2027/22-7-2027/20:30",
+   "entradas": "https://tickets.baila.fm/marc-anthony-en-madrid-2027-22-jul-entradas",
    "agotado": false
   },
   {
@@ -1692,6 +1701,15 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/pablo-alboran-tour-sinfonico-2027/16-10-2027/20:30",
    "entradas": "https://tickets.baila.fm/pablo-alboran-tour-sinfonico-2027-16-oct-madrid-entradas",
+   "agotado": false
+  },
+  {
+   "titulo": "Raphael Tour 2027",
+   "fecha": "2027-10-22T20:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/raphael-tour-2027-20271022/",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1902,12 +1920,30 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Raphael - Tour 2027",
+   "fecha": "2027-12-11T20:30:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/raphael-tour-2027/11-12-2027/20:30",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Rosana - VAS (Vamos a Star)",
    "fecha": "2027-12-13T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/rosana-vas-vamos-a-star/13-12-2027/20:30",
    "entradas": "https://tickets.baila.fm/rosana-13-dic-madrid-entradas",
+   "agotado": false
+  },
+  {
+   "titulo": "Raphael - Tour 2027",
+   "fecha": "2027-12-18T20:30:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/raphael-tour-2027/18-12-2027/20:30",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -1962,6 +1998,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/samurai-el-rastro-del-amarre-20280219/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/events/63178",
+   "agotado": false
+  },
+  {
+   "titulo": "Ismael Serrano - Ese cuento tan bonito",
+   "fecha": "2028-03-19T20:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/ismael-serrano-ese-cuento-tan-bonito/19-3-2028/20:00",
+   "entradas": null,
    "agotado": false
   },
   {

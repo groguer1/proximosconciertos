@@ -2,10 +2,10 @@
  "artista": "Raphael",
  "slug": "raphael",
  "gira": "Raphaelísimo Tour 2026",
- "revisado": "2026-12-21",
+ "revisado": "2026-12-22",
  "fuente": "https://raphaelnet.com/gira/",
  "fuente_nombre": "web oficial de Raphael",
- "nota_2027": "Sí. A 25 de noviembre de 2026, la web oficial de Raphael publica una fecha en 2027: Las Palmas de Gran Canaria (Gran Canaria Arena), el 16 de octubre, que antes estaba anunciada para el 7 de diciembre de 2026.",
+ "nota_2027": "Sí. A 22 de diciembre de 2026, la web oficial de Raphael publica nueve fechas en 2027, de septiembre a diciembre: Sevilla (11/09), Córdoba (25/09), Murcia (2/10), Las Palmas de Gran Canaria (16/10), Valencia (22/10), Málaga (20/11), Barcelona (26/11) y Madrid (11 y 18/12).",
  "fechas": [
   {
    "fecha": "2026-11-07",
@@ -50,18 +50,82 @@
    "entradas": "https://www.elcorteingles.es/entradas/conciertos/entradas-raphael-raphaelisimo-madrid-19-diciembre/"
   },
   {
+   "fecha": "2027-09-11",
+   "hora": "",
+   "ciudad": "Sevilla",
+   "recinto": "Plaza de Toros de la Real Maestranza",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089VP0000089U100000857X-raphaelmaestranzamb-channel/"
+  },
+  {
+   "fecha": "2027-09-25",
+   "hora": "",
+   "ciudad": "Córdoba",
+   "recinto": "Plaza de Toros de Córdoba",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089wj0000089Uu000000009-raphaelmainake-channel/"
+  },
+  {
+   "fecha": "2027-10-02",
+   "hora": "",
+   "ciudad": "Murcia",
+   "recinto": "Plaza de Toros de Murcia",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089wH0000089US000000006-raphaelavenidadelson-channel/"
+  },
+  {
    "fecha": "2027-10-16",
    "hora": "",
    "ciudad": "Las Palmas de Gran Canaria",
    "recinto": "Gran Canaria Arena",
-   "entradas": "https://www.entradas.com/artist/raphael/"
+   "entradas": "https://www.entradas.com/event/raphael-gran-canaria-arena-20995403/"
+  },
+  {
+   "fecha": "2027-10-22",
+   "hora": "",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089VX0000089UD0000085oj-raphaelvalencia-channel/"
+  },
+  {
+   "fecha": "2027-11-20",
+   "hora": "",
+   "ciudad": "Málaga",
+   "recinto": "Palacio de Deportes José María Martín Carpena",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089wS0000089v3000000001-raphaelconciertosmun-channel/"
+  },
+  {
+   "fecha": "2027-11-26",
+   "hora": "",
+   "ciudad": "Barcelona",
+   "recinto": "Palau Sant Jordi",
+   "entradas": "https://tickets.oneboxtds.com/theproject/events/63181"
+  },
+  {
+   "fecha": "2027-12-11",
+   "hora": "",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089we0000089Up000000005-raphael_victoria-channel/"
+  },
+  {
+   "fecha": "2027-12-18",
+   "hora": "",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "entradas": "https://www.elcorteingles.es/entradas/channels/raphael/performance/performance-0000089we0000089Up000000005-raphael_victoria-channel/"
   }
  ],
  "vigilar": {
   "url": "https://raphaelnet.com/gira/",
   "patron": "([0-3][0-9]/[01][0-9]/20[0-9]{2})",
   "huella": [
-   "16/10/2027"
+   "02/10/2027",
+   "11/09/2027",
+   "11/12/2027",
+   "16/10/2027",
+   "18/12/2027",
+   "20/11/2027",
+   "22/10/2027",
+   "25/09/2027",
+   "26/11/2027"
   ]
  }
 }
