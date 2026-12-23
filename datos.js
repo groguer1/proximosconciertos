@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-22. No editar a mano.
+// Generado por actualizar.py el 2026-12-23. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "eventos": [
   {
    "titulo": "Melendi- Pop Rock Tour",
@@ -980,7 +980,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/marlena-valencia-20270422/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/63267",
    "agotado": false
   },
   {
@@ -1421,7 +1421,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/john-fogerty-20270701/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3112314?hl=es-ES",
    "agotado": false
   },
   {
@@ -2006,7 +2006,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/ismael-serrano-ese-cuento-tan-bonito/19-3-2028/20:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/ismael-serrano-19-mar-madrid-entradas",
    "agotado": false
   },
   {
