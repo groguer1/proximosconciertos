@@ -2,7 +2,7 @@
   "artista": "Melendi",
   "slug": "melendi",
   "gira": "Pop Rock Tour",
-  "revisado": "2026-12-19",
+  "revisado": "2026-12-24",
   "fuente": "https://www.melendioficial.com/conciertos/",
   "fuente_nombre": "web oficial de Melendi",
   "nota_2027": "A 19 de diciembre de 2026, la web oficial de Melendi publica 20 citas en España en 2027, de Baqueira-Beret (12-13 de marzo) a Almería (28 de agosto).",
@@ -164,7 +164,8 @@
       "ciudad": "Avilés",
       "recinto": "Pabellón de Exposiciones de La Magdalena",
       "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/3053400",
-      "ficha": "https://www.melendioficial.com/conciertos/"
+      "ficha": "https://www.melendioficial.com/conciertos/",
+      "estado": "agotado"
     },
     {
       "fecha": "2027-05-14",

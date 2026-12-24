@@ -46,7 +46,7 @@ def pagina(a):
     fechas = [f for f in a["fechas"] if fin(f) >= HOY]
     fechas.sort(key=lambda f: f["fecha"])
     rev = datetime.date.fromisoformat(a["revisado"])
-    anios = sorted({f["fecha"][:4] for f in fechas}) or [str(HOY.year)]
+    anios = sorted({f["fecha"][:4] for f in fechas}) or [str(HOY.year + (HOY.month == 12))]
     anio_txt = " y ".join(anios)
     ciudades = []
     for f in fechas:
@@ -57,7 +57,7 @@ def pagina(a):
     titulo = f"Conciertos de {a['artista']} {anio_txt}: fechas y entradas"
     desc = (f"Todas las fechas de {a['artista']} en España: {n} conciertos del {a['gira']} en "
             f"{', '.join(ciudades[:-1])} y {ciudades[-1]}, con hora, recinto y enlace a la venta oficial."
-            if n else f"Próximos conciertos de {a['artista']} en España.")
+            if n else a.get("sin_fechas") or f"{a['artista']} no tiene ahora mismo conciertos con entradas a la venta en España.")
 
     filas, por_ciudad = [], {}
     for f in fechas:
@@ -105,14 +105,23 @@ def pagina(a):
     } for f in fechas]
     faq = [
         (f"¿Cuándo actúa {a['artista']} en España?",
+         (a.get("sin_fechas") or "Ahora mismo no hay conciertos anunciados.") if not n else
          f"El {a['gira']} tiene {n} conciertos: " + "; ".join(
              f"{c}, {', '.join(ds)}" for c, ds in por_ciudad.items()) + "."),
         (f"¿Dónde se compran las entradas de {a['artista']}?",
-         f"En los enlaces de venta que publica la {a['fuente_nombre']}. Cada fecha de esta página "
-         f"enlaza directamente a esa venta. Desconfía de reventas con precios por encima del oficial."),
+         f"En los enlaces de venta que publica la {a['fuente_nombre']}. {'Cada fecha de esta página enlaza directamente a esa venta. ' if n else ''}"
+         f"Desconfía de reventas con precios por encima del oficial."),
         (f"¿Hay conciertos de {a['artista']} en 2027?", a.get("nota_2027", "")),
     ]
     faq = [(q, r) for q, r in faq if r]
+    # Sin fechas por delante no se enseñan ceros ni una lista vacía: se dice lo que hay.
+    entradilla = ("Todas las fechas de la gira en España, con el recinto, la hora y el enlace a la venta oficial de cada concierto."
+                  if n else e(a.get("sin_fechas") or "Ahora mismo no hay conciertos anunciados en España."))
+    datos_hero = f"""<div class="facts">
+      <div><b>{n}</b><span>conciertos</span></div>
+      <div><b>{len(ciudades)}</b><span>ciudades</span></div>
+      <div><b>{fecha_corta(datetime.date.fromisoformat(fechas[-1]['fecha']))}</b><span>último concierto</span></div>
+    </div>""" if n else ""
     ld = {"@context": "https://schema.org", "@graph": eventos_ld + [{
         "@type": "FAQPage",
         "mainEntity": [{"@type": "Question", "name": q,
@@ -195,22 +204,17 @@ footer{{margin-top:56px;border-top:1px solid var(--line);padding:24px 0 40px;col
   <section class="hero">
     <div class="tag">{e(a['gira'])}</div>
     <h1>Conciertos de {e(a['artista'])} {anio_txt}</h1>
-    <p>Todas las fechas de la gira en España, con el recinto, la hora y el enlace a la venta oficial de cada concierto.</p>
-    <div class="facts">
-      <div><b>{n}</b><span>conciertos</span></div>
-      <div><b>{len(ciudades)}</b><span>ciudades</span></div>
-      <div><b>{fecha_corta(datetime.date.fromisoformat(fechas[-1]['fecha'])) if fechas else '—'}</b><span>último concierto</span></div>
-    </div>
+    <p>{entradilla}</p>
+    {datos_hero}
   </section>
   <p class="rev">Revisado el {rev.day} de {MESES[rev.month-1]} de {rev.year} contra la <a href="{e(a['fuente'])}" rel="noopener">{e(a['fuente_nombre'])}</a>.</p>
 
   <h2>Fechas y entradas</h2>
   <ul class="dates">
-{chr(10).join(filas) if filas else '<li>No hay conciertos anunciados ahora mismo.</li>'}
+{chr(10).join(filas) if filas else '<li>Ahora mismo no hay entradas a la venta. En cuanto se publiquen, las pondremos aquí.</li>'}
   </ul>
 
-  <h2>Resumen por ciudad</h2>
-  <ul class="resumen">{resumen}</ul>
+{f'<h2>Resumen por ciudad</h2><ul class="resumen">{resumen}</ul>' if n else ''}
 
   <h2>Preguntas frecuentes</h2>
   {''.join(f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in faq)}

@@ -2,7 +2,7 @@
   "artista": "David Bisbal",
   "slug": "david-bisbal",
   "gira": "Tour Eternos España 2027",
-  "revisado": "2026-12-19",
+  "revisado": "2026-12-24",
   "fuente": "https://tienda.davidbisbal.com/pages/tour-eternos-espana-2027",
   "fuente_nombre": "web oficial de David Bisbal",
   "fechas": [
@@ -12,11 +12,11 @@
       "ciudad": "Valencia",
       "recinto": "Roig Arena",
       "entradas": "https://tienda.davidbisbal.com/pages/22-de-mayo-2027-roig-arena-valencia",
-      "nota": "Lista de espera en la web oficial (12/12/2026)"
+      "nota": "Lista de espera en la web oficial (24/12/2026)"
     },
     {
       "fecha": "2027-05-28",
-      "hora": "",
+      "hora": "22:00",
       "ciudad": "Valladolid",
       "recinto": "Polideportivo Pisuerga",
       "entradas": "https://emotionalevents.es/concierto/david-bisbal-valladolid-28-de-mayo/"
@@ -55,7 +55,7 @@
       "ciudad": "Murcia",
       "recinto": "Plaza de Toros de Murcia",
       "entradas": "https://tienda.davidbisbal.com/pages/19-de-junio-2027-plaza-de-toros-murcia",
-      "nota": "Lista de espera en la web oficial (12/12/2026)"
+      "nota": "Lista de espera en la web oficial (24/12/2026)"
     },
     {
       "fecha": "2027-06-22",
@@ -77,7 +77,7 @@
       "ciudad": "Almería",
       "recinto": "Plaza de Toros de Almería",
       "entradas": "",
-      "nota": "Lista de espera en la web oficial (30/10/2026)"
+      "nota": "Lista de espera en la web oficial (24/12/2026)"
     },
     {
       "fecha": "2027-06-27",
@@ -92,7 +92,7 @@
       "ciudad": "Madrid",
       "recinto": "Movistar Arena",
       "entradas": "",
-      "nota": "Lista de espera en la web oficial (30/10/2026)"
+      "nota": "Lista de espera en la web oficial (24/12/2026)"
     },
     {
       "fecha": "2027-07-03",
@@ -100,6 +100,13 @@
       "ciudad": "Córdoba",
       "recinto": "Recinto Ferial",
       "entradas": "https://www.enterticket.es/eventos/david-bisbal-en-cordoba-821181"
+    },
+    {
+      "fecha": "2027-07-08",
+      "hora": "22:00",
+      "ciudad": "O Porriño",
+      "recinto": "Petra Rosa Festival (Canteiras do Porriño)",
+      "entradas": "https://petrarosafestival.com/david-bisbal-porrino-8-de-julio-2027"
     },
     {
       "fecha": "2027-07-10",
@@ -143,7 +150,7 @@
       "ciudad": "Sevilla",
       "recinto": "Plaza de Toros de la Real Maestranza",
       "entradas": "",
-      "nota": "Lista de espera en la web oficial (30/10/2026)"
+      "nota": "Lista de espera en la web oficial (24/12/2026)"
     },
     {
       "fecha": "2027-09-10",
@@ -151,6 +158,27 @@
       "ciudad": "Sevilla",
       "recinto": "Plaza de Toros de la Real Maestranza",
       "entradas": "https://davidbisbal.lnk.to/10_06_2027_sevilla"
+    },
+    {
+      "fecha": "2027-09-17",
+      "hora": "21:30",
+      "ciudad": "Alcalá de Henares",
+      "recinto": "Los Conciertos de la Muralla (Huerta del Obispo)",
+      "entradas": "https://www.losconciertosdelamuralla.com/david-bisbal-alcala-de-henares-17-de-septiembre-2027"
+    },
+    {
+      "fecha": "2027-09-24",
+      "hora": "",
+      "ciudad": "Tarragona",
+      "recinto": "Tarraco Arena",
+      "entradas": "https://tickets.oneboxtds.com/tarracoarena/select/3113129?hl=es-ES"
+    },
+    {
+      "fecha": "2027-10-02",
+      "hora": "21:30",
+      "ciudad": "Salamanca",
+      "recinto": "Multiusos Sánchez Paraíso",
+      "entradas": "https://emotionalevents.es/concierto/david-bisbal-salamanca-2-de-octubre-2027"
     }
   ],
   "vigilar": {
@@ -175,6 +203,7 @@
       "27_06_27_almeria",
       "29_05_27_BilbaoWE",
       "david-bisbal-en-cordoba-821181",
+      "david-bisbal-salamanca-2-de-octubre-2027",
       "david-bisbal-valladolid-28-de-mayo"
     ],
     "manual": true
