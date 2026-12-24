@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-23. No editar a mano.
+// Generado por actualizar.py el 2026-12-24. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-23",
+ "actualizado": "2026-12-24",
  "eventos": [
-  {
-   "titulo": "Melendi- Pop Rock Tour",
-   "fecha": "2026-12-23T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/melendi-pop-rock-tour/23-12-2026/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2684688",
-   "agotado": false
-  },
   {
    "titulo": "Taburete- El perro que fuma tour 2026",
    "fecha": "2026-12-26T21:00:00",
