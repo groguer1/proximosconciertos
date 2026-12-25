@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-24. No editar a mano.
+// Generado por actualizar.py el 2026-12-25. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-24",
+ "actualizado": "2026-12-25",
  "eventos": [
   {
    "titulo": "Taburete- El perro que fuma tour 2026",
