@@ -5,7 +5,7 @@ Cada JSON se rellena a mano contra la WEB OFICIAL del artista (o de su promotora
 y lleva la fecha de la última revisión. Las fechas ya pasadas se quitan solas al
 regenerar. Uso:  python3 generar_artistas.py
 """
-import json, html, datetime, pathlib
+import json, html, datetime, pathlib, re
 from urllib.parse import quote, urlsplit
 
 
@@ -54,11 +54,92 @@ def dias_corto(f):
     return f"{fecha_corta(d)} al {fecha_corta(h)}"
 
 
+def en_recinto(r):
+    """«en el Movistar Arena», «en la Plaza de Toros…» o «en Muelle Live»."""
+    if re.match(r"(Movistar|Roig|Navarra|Buesa|Bizkaia|Gran Canaria) Arena|Coliseum|Palau|Palacio|Pabellón|Auditorio|Estadio|Teatro|Recinto|Parking|Espacio|Polideportivo|Riyadh|Bilbao Arena", r):
+        return "en el " + r
+    return ("en la " if re.match(r"Plaza|Campa ", r) else "en ") + r
+
+
+def cuando(fs):
+    """«el martes 26 de octubre de 2027, a las 20:30, en el Movistar Arena». Junta las fechas del mismo recinto y hora."""
+    grupos = {}
+    for f in fs:
+        grupos.setdefault((f["recinto"], f.get("hora")), []).append("el " + fecha_larga(datetime.date.fromisoformat(f["fecha"])))
+    return "; ".join(f"{lista_y(ds)}, {('a las ' + h + ', ') if h else ''}{en_recinto(r)}{'' if h else ' (hora por confirmar)' if len(grupos) > 1 else '. La hora está por confirmar'}"
+                     for (r, h), ds in grupos.items())
+
+
+def poner_horas(a):
+    """Si la web del artista no da la hora pero el recinto ya la publica en su agenda (datos.js), se usa la del recinto."""
+    ag = json.loads(re.sub(r"^.*?window\.AGENDA = |;\s*$", "", (RAIZ / "datos.js").read_text(encoding="utf-8"), flags=re.S))["eventos"]
+    for f in a["fechas"]:
+        if not f.get("fecha_fin"):
+            hs = {ev["fecha"][11:16] for ev in ag if ev["fecha"][:10] == f["fecha"] and ev["recinto"] == f["recinto"]
+                  and re.search(r"\b" + re.escape(a["artista"].lower()) + r"\b", ev["titulo"].lower()) and len(ev["fecha"]) > 10 and ev["fecha"][11:16] != "00:00"}
+            if f.get("hora"):
+                if hs and f["hora"] not in hs:
+                    print(f"⚠ {a['artista']} {f['fecha']}: la ficha dice {f['hora']} y el {f['recinto']} {', '.join(sorted(hs))}. Comprobar")
+                continue
+            if len(hs) == 1:
+                f["hora"] = hs.pop()
+                print(f"  {a['artista']} {f['fecha']}: hora {f['hora']} según el {f['recinto']}")
+    return a
+
+
+def lista_y(xs):
+    return xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " y " + xs[-1]
+
+
+def textos(a, fechas, ciudades):
+    """Texto que se escribe solo con los datos ya verificados: resumen de la gira, cómo llegar y fechas pasadas.
+    No se añade nada que no esté en el JSON del artista o en la guía del recinto."""
+    n, s = len(fechas), ""
+    pasadas = sorted((f for f in a["fechas"] if fin(f) < HOY), key=lambda f: f["fecha"], reverse=True)
+    if n:
+        p, u = fechas[0], fechas[-1]
+        dp = datetime.date.fromisoformat(p["fecha"])
+        agot = [f for f in fechas if f.get("estado") == "agotado"]
+        s += f"<h2>La gira de {e(a['artista'])} en España</h2><p>"
+        if n == 1:
+            s += f"{e(a['artista'])} tiene anunciado un concierto en España. Es en {e(p['ciudad'])}, {e(cuando([p]))}."
+        else:
+            s += (f"Hay {n} fechas anunciadas en {len(ciudades)} {'ciudades' if len(ciudades) > 1 else 'ciudad'}. "
+                  f"La primera es en {e(p['ciudad'])}, el {fecha_larga(dp)}, y la última en {e(u['ciudad'])}, "
+                  f"el {fecha_larga(datetime.date.fromisoformat(u['fecha']))}.")
+        s += "</p>"
+        if agot:
+            s += ("<p>Según la última revisión, " + "ya no quedan entradas para "
+                  + e(lista_y([f"{f['ciudad']} ({dias_corto(f)})" for f in agot])) + ".</p>")
+    guias = ""
+    for g in sorted((RAIZ / "datos" / "recintos").glob("*.json")):
+        rec = json.loads(g.read_text(encoding="utf-8"))
+        aqui = [f for f in fechas if f["recinto"] == rec["nombre"]]
+        if aqui:
+            guias += (f"<h3>{e(rec['nombre'])}, en {e(rec['ciudad'])}</h3><p>{e(lista_y([dias_corto(f) for f in aqui]).capitalize())}. "
+                      f"{e(rec['resumen'])} Tienes los accesos, el parking y lo que no se puede llevar en la "
+                      f"<a href=\"../recintos/{rec['slug']}.html\">guía del {e(rec['nombre'])}</a>.</p>")
+    if guias:
+        s += "<h2>Cómo llegar al concierto</h2>" + guias
+    if pasadas:
+        s += (f"<h2>Fechas que ya han pasado</h2><p>Estos conciertos de {e(a['artista'])} en España ya no están a la venta.</p><ul class=\"resumen\">"
+              + "".join(f"<li>{fecha_larga(datetime.date.fromisoformat(f['fecha'])).capitalize()}: {e(f['recinto'])}, {e(f['ciudad'])}</li>" for f in pasadas) + "</ul>")
+    return s
+
+
+def otras_giras(slug):
+    ls = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((RAIZ / "datos" / "artistas").glob("*.json"))]
+    return ('<h2>Otras giras por España</h2><ul class="resumen">' + "".join(
+        f"<li><a href=\"{o['slug']}.html\">Conciertos de {e(o['artista'])}</a></li>" for o in ls if o["slug"] != slug) + "</ul>")
+
+
 def pagina(a):
     fechas = [f for f in a["fechas"] if fin(f) >= HOY]
     fechas.sort(key=lambda f: f["fecha"])
     rev = datetime.date.fromisoformat(a["revisado"])
-    anios = sorted({f["fecha"][:4] for f in fechas}) or [str(HOY.year + (HOY.month == 12))]
+    anios = sorted({f["fecha"][:4] for f in fechas})
+    if not anios:   # gira terminada: se busca por el año que acaba de pasar y por el siguiente
+        anios = sorted({f["fecha"][:4] for f in a["fechas"]} | {str(HOY.year + (HOY.month == 12))})[-2:]
     anio_txt = " y ".join(anios)
     ciudades = []
     for f in fechas:
@@ -118,13 +199,19 @@ def pagina(a):
     faq = [
         (f"¿Cuándo actúa {a['artista']} en España?",
          (a.get("sin_fechas") or "Ahora mismo no hay conciertos anunciados.") if not n else
-         f"El {a['gira']} tiene {n} conciertos: " + "; ".join(
+         f"Hay {n} {'fecha anunciada' if n == 1 else 'fechas anunciadas'} en España: " + "; ".join(
              f"{c}, {', '.join(ds)}" for c, ds in por_ciudad.items()) + "."),
         (f"¿Dónde se compran las entradas de {a['artista']}?",
          f"En los enlaces de venta que publica la {a['fuente_nombre']}. {'Cada fecha de esta página enlaza directamente a esa venta. ' if n else ''}"
          f"Desconfía de reventas con precios por encima del oficial."),
         (f"¿Hay conciertos de {a['artista']} en 2027?", a.get("nota_2027", "")),
     ]
+    for c in ciudades[:8]:   # «concierto de X en Madrid»: así se busca
+        fs = [f for f in fechas if f["ciudad"] == c and not f.get("fecha_fin")]
+        if fs:
+            faq.append((f"¿Cuándo es el concierto de {a['artista']} en {c}?" if len(fs) == 1 else f"¿Cuándo son los conciertos de {a['artista']} en {c}?",
+                        f"{'Es' if len(fs) == 1 else 'Son'} {cuando(fs)}."
+                        + (" Las entradas están agotadas según la última revisión." if all(f.get("estado") == "agotado" for f in fs) else "")))
     faq = [(q, r) for q, r in faq if r]
     # Sin fechas por delante no se enseñan ceros ni una lista vacía: se dice lo que hay.
     entradilla = ("Todas las fechas de la gira en España, con el recinto, la hora y el enlace a la venta oficial de cada concierto."
@@ -201,6 +288,7 @@ ul.dates{{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;
 .row.soldout .btn{{background:var(--muted)}}
 .btn{{flex:none;display:inline-flex;align-items:center;border-radius:999px;padding:10px 16px;font:600 14px Archivo,sans-serif;text-decoration:none;background:var(--accent);color:#fff;white-space:nowrap}}
 ul.resumen{{padding-left:20px}}
+h3{{font:700 18px/1.3 Archivo,sans-serif;margin:18px 0 6px}}
 details{{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 10px}}
 summary{{font-weight:600;cursor:pointer}}
 details p{{margin:10px 0 0;color:var(--muted)}}
@@ -227,11 +315,13 @@ footer{{margin-top:56px;border-top:1px solid var(--line);padding:24px 0 40px;col
   </ul>
 
 {f'<h2>Resumen por ciudad</h2><ul class="resumen">{resumen}</ul>' if n else ''}
+  {textos(a, fechas, ciudades)}
 
   <h2>Preguntas frecuentes</h2>
   {''.join(f'<details><summary>{e(q)}</summary><p>{e(r)}</p></details>' for q, r in faq)}
 
   <p class="aviso">Próximos Conciertos no vende entradas. Los botones llevan a la venta que enlaza la propia {e(a['fuente_nombre'])}. Las fechas y los horarios pueden cambiar: confírmalos allí antes de comprar.{' Algunos botones son enlaces de afiliado: si compras a través de ellos, Próximos Conciertos puede recibir una comisión, sin que a ti te cueste más.' if any(f.get('afiliado') for f in a['fechas']) else ''}</p>
+  {otras_giras(a['slug'])}
 </main>
 <footer><div class="wrap">Próximos Conciertos · Agenda de conciertos en España. Datos de fuentes oficiales, revisados a mano. · <a href="../contacto.html">Contacto</a> · <a href="../aviso-legal.html">Aviso legal</a> · <a href="../privacidad.html">Privacidad</a> · <a href="../cookies.html">Cookies</a></div></footer>
 </body>
@@ -255,7 +345,7 @@ def arte(nombre):
 if __name__ == "__main__":
     indice = {}
     for p in sorted((RAIZ / "datos" / "artistas").glob("*.json")):
-        a = poner_afiliados(json.loads(p.read_text(encoding="utf-8")))
+        a = poner_horas(poner_afiliados(json.loads(p.read_text(encoding="utf-8"))))
         dias = (HOY - datetime.date.fromisoformat(a["revisado"])).days
         if dias > 7:
             print(f"⚠ {a['artista']}: revisado hace {dias} días; toca repasarlo contra {a['fuente']}")
@@ -272,6 +362,25 @@ if __name__ == "__main__":
               + "".join(f'<li><a href="artistas/{s}.html">Conciertos de {e(n)}</a></li>' for n, s in nombres.items())
               + "</ul></section><!--/ARTISTAS-->")
     idx = RAIZ / "index.html"
-    idx.write_text(_re.sub(r"<!--ARTISTAS-->.*?<!--/ARTISTAS-->", lambda m: bloque, idx.read_text(encoding="utf-8"), flags=_re.S), encoding="utf-8")
+    portada = _re.sub(r"<!--ARTISTAS-->.*?<!--/ARTISTAS-->", lambda m: bloque, idx.read_text(encoding="utf-8"), flags=_re.S)
+    # La agenda escrita en el propio HTML. El JavaScript la sustituye al cargar por las tarjetas con filtros.
+    ag = json.loads(_re.sub(r"^.*?window\.AGENDA = |;\s*$", "", (RAIZ / "datos.js").read_text(encoding="utf-8"), flags=_re.S))
+    meses = {}
+    for ev in ag["eventos"]:
+        if ev["fecha"][:10] >= HOY.isoformat():
+            meses.setdefault(ev["fecha"][:7], []).append(ev)
+    est = ""
+    for k, evs in meses.items():
+        est += f'<section><div class="month"><h2>{MESES[int(k[5:]) - 1]} {k[:4]}</h2><span>{len(evs)} concierto{"s" if len(evs) > 1 else ""}</span></div><ul>'
+        for ev in evs:
+            d = datetime.date.fromisoformat(ev["fecha"][:10])
+            t = " ".join(ev["titulo"].split())
+            pag = next((u for nom, u in indice.items() if re.search(r"\b" + re.escape(nom) + r"\b", t.lower())), None)
+            est += (f'<li>{e(fecha_larga(d).capitalize())}{", " + ev["fecha"][11:16] + " h" if len(ev["fecha"]) > 10 else ""}: '
+                    f'<a href="{e(pag or ev["info"] or ev["entradas"] or "#")}">{e(t)}</a>, {e(ev["recinto"])} ({e(ev["ciudad"])})'
+                    f'{". Agotado" if ev["agotado"] else ""}</li>')
+        est += "</ul></section>"
+    portada = _re.sub(r'<div id="lista">.*?</div><!--/AGENDA-->|<div id="lista"></div>', lambda m: f'<div id="lista">{est}</div><!--/AGENDA-->', portada, flags=_re.S)
+    idx.write_text(portada, encoding="utf-8")
     (RAIZ / "artistas" / "indice.js").write_text(
         "window.ARTISTAS = " + json.dumps(indice, ensure_ascii=False) + ";\n", encoding="utf-8")

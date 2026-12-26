@@ -3,7 +3,7 @@
  "slug": "carolina-durante",
  "tipo": "MusicGroup",
  "gira": "Fin de la aventura",
- "revisado": "2026-12-24",
+ "revisado": "2026-12-26",
  "fuente": "https://carolinadurante.com/conciertos/",
  "fuente_nombre": "web oficial de Carolina Durante",
  "nota_2027": "Su web oficial publica una fecha en 2027: Madrid, Movistar Arena, el 8 de enero.",
@@ -49,10 +49,11 @@
   },
   {
    "fecha": "2027-01-08",
-   "hora": "20:00",
+   "hora": "20:30",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "entradas": "https://entradas.baila.fm/baila/select/2654665"
+   "entradas": "https://entradas.baila.fm/baila/select/2654665",
+   "estado": "agotado"
   }
  ],
  "vigilar": {
