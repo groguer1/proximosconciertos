@@ -6,6 +6,7 @@ y lleva la fecha de la última revisión. Las fechas ya pasadas se quitan solas 
 regenerar. Uso:  python3 generar_artistas.py
 """
 import json, html, datetime, pathlib
+from urllib.parse import quote, urlsplit
 
 
 # Imagen genérica de la web para los datos estructurados de eventos (Google pide 16:9, 4:3 y 1:1).
@@ -17,6 +18,17 @@ MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto",
          "septiembre","octubre","noviembre","diciembre"]
 DIAS = ["lunes","martes","miércoles","jueves","viernes","sábado","domingo"]
 e = html.escape
+
+
+
+def poner_afiliados(a):
+    """Enlace de afiliado automático (Awin) para la venta en El Corte Inglés. Programa aprobado en diciembre de 2026.
+    El enlace oficial del JSON no se toca: aquí solo se rellena «afiliado» al generar."""
+    for f in a["fechas"]:
+        url = f.get("entradas") or ""
+        if not f.get("afiliado") and (urlsplit(url).hostname or "").endswith("elcorteingles.es"):
+            f["afiliado"] = f"https://www.awin1.com/cread.php?awinmid=13034&awinaffid=3033279&clickref=pc-{a['slug']}&ued={quote(url, safe='')}"
+    return a
 
 
 def fecha_larga(d):
@@ -243,7 +255,7 @@ def arte(nombre):
 if __name__ == "__main__":
     indice = {}
     for p in sorted((RAIZ / "datos" / "artistas").glob("*.json")):
-        a = json.loads(p.read_text(encoding="utf-8"))
+        a = poner_afiliados(json.loads(p.read_text(encoding="utf-8")))
         dias = (HOY - datetime.date.fromisoformat(a["revisado"])).days
         if dias > 7:
             print(f"⚠ {a['artista']}: revisado hace {dias} días; toca repasarlo contra {a['fuente']}")
@@ -254,7 +266,7 @@ if __name__ == "__main__":
     import re as _re
     nombres = {}
     for p in sorted((RAIZ / "datos" / "artistas").glob("*.json")):
-        a = json.loads(p.read_text(encoding="utf-8"))
+        a = poner_afiliados(json.loads(p.read_text(encoding="utf-8")))
         nombres[a["artista"]] = a["slug"]
     bloque = ('<!--ARTISTAS--><section class="giras"><h2>Giras completas por España</h2><ul>'
               + "".join(f'<li><a href="artistas/{s}.html">Conciertos de {e(n)}</a></li>' for n, s in nombres.items())
