@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-26. No editar a mano.
+// Generado por actualizar.py el 2026-12-27. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-26",
+ "actualizado": "2026-12-27",
  "eventos": [
-  {
-   "titulo": "Taburete- El perro que fuma tour 2026",
-   "fecha": "2026-12-26T21:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/taburete-el-perro-que-fuma-tour-2026/26-12-2026/21:00",
-   "entradas": null,
-   "agotado": true
-  },
   {
    "titulo": "Amaral - Dolce Vita Tour Fin de Gira",
    "fecha": "2026-12-28T20:30:00",
@@ -162,15 +153,6 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/nina-polaca-onu-tour/15-1-2027/20:30",
    "entradas": "https://entradas.baila.fm/baila/select/2760119",
-   "agotado": false
-  },
-  {
-   "titulo": "Duncan Dhu - Concierto fin de gira - Inverfest 2027",
-   "fecha": "2027-01-16T20:00:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/duncan-dhu-concierto-fin-de-gira-inverfest-2027/16-1-2027/20:00",
-   "entradas": "https://entradas.baila.fm/baila/select/2663700",
    "agotado": false
   },
   {

@@ -56,6 +56,8 @@ def dias_corto(f):
 
 def en_recinto(r):
     """«en el Movistar Arena», «en la Plaza de Toros…» o «en Muelle Live»."""
+    if r == "Recinto por confirmar":
+        return "en un recinto por confirmar"
     if re.match(r"(Movistar|Roig|Navarra|Buesa|Bizkaia|Gran Canaria) Arena|Coliseum|Palau|Palacio|Pabellón|Auditorio|Estadio|Teatro|Recinto|Parking|Espacio|Polideportivo|Riyadh|Bilbao Arena", r):
         return "en el " + r
     return ("en la " if re.match(r"Plaza|Campa ", r) else "en ") + r
