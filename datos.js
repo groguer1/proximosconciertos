@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-27. No editar a mano.
+// Generado por actualizar.py el 2026-12-28. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "eventos": [
   {
    "titulo": "Amaral - Dolce Vita Tour Fin de Gira",
