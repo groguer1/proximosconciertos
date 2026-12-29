@@ -1,16 +1,7 @@
-// Generado por actualizar.py el 2026-12-28. No editar a mano.
+// Generado por actualizar.py el 2026-12-29. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-28",
+ "actualizado": "2026-12-29",
  "eventos": [
-  {
-   "titulo": "Amaral - Dolce Vita Tour Fin de Gira",
-   "fecha": "2026-12-28T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/amaral-dolce-vita-tour-fin-de-gira/28-12-2026/20:30",
-   "entradas": null,
-   "agotado": true
-  },
   {
    "titulo": "La Oreja de Van Gogh - Tantas cosas que contar Tour 2026",
    "fecha": "2026-12-30T20:30:00",
@@ -156,6 +147,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Duncan Dhu - Concierto fin de gira - Inverfest 2027",
+   "fecha": "2027-01-16T20:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/duncan-dhu-concierto-fin-de-gira-inverfest-2027/16-1-2027/20:00",
+   "entradas": "https://entradas.baila.fm/baila/select/2663700",
+   "agotado": false
+  },
+  {
    "titulo": "El Tour Intergaláctico - La La Love You",
    "fecha": "2027-01-16T21:00:00",
    "ciudad": "Valencia",
@@ -242,8 +242,8 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/barry-b-the-barry-b-show/23-1-2027/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2737223",
-   "agotado": false
+   "entradas": null,
+   "agotado": true
   },
   {
    "titulo": "Fin de gira - Carlos Ares",
@@ -386,7 +386,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/nina-polaca-20270205/",
-   "entradas": "https://www.roigarena.com/es/event/nina-polaca-20270205/tickets/",
+   "entradas": "https://www.enterticket.es/eventos/nina-polaca-valencia-596756",
    "agotado": false
   },
   {
@@ -696,6 +696,15 @@ window.AGENDA = {
    "agotado": false
   },
   {
+   "titulo": "Fugees - 30th Anniversary of The Score",
+   "fecha": "2027-03-15T21:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/the-fugees-30th-anniversary-of-the-score/15-3-2027/21:00",
+   "entradas": null,
+   "agotado": false
+  },
+  {
    "titulo": "Saint Etienne",
    "fecha": "2027-03-19T21:00:00",
    "ciudad": "Valencia",
@@ -756,6 +765,15 @@ window.AGENDA = {
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/tash-sultana-eu-uk-tour-2027/31-3-2027/21:00",
    "entradas": "https://entradas.baila.fm/baila/select/2587736",
+   "agotado": false
+  },
+  {
+   "titulo": "Los40 Primavera Pop 2027",
+   "fecha": "2027-04-02T20:00:00",
+   "ciudad": "Madrid",
+   "recinto": "Movistar Arena",
+   "info": "https://www.movistararena.es/programacion/evento/los40-primavera-pop-2027/2-4-2027/20:00",
+   "entradas": "https://www.ticketmaster.es/event/1213059044?subchannel_id=43&brand=base_mb_es",
    "agotado": false
   },
   {
@@ -827,7 +845,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/thirty-seconds-to-mars-20270409/",
-   "entradas": "https://www.roigarena.com/es/event/thirty-seconds-to-mars-20270409/tickets/",
+   "entradas": "https://www.livenation.es/event/thirty-seconds-to-mars-valencia-tickets-edp1665618",
    "agotado": false
   },
   {
@@ -944,7 +962,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/San-Luis-20270418/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3053388?hl=es-ES",
+   "entradas": "https://tickets.oneboxtds.com/lasordera/select/3052403?viewCode=V_Vista_Principal",
    "agotado": false
   },
   {
@@ -1232,7 +1250,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/la-cabra-mecanica-20270521/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/events/62226",
    "agotado": false
   },
   {
