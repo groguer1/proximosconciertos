@@ -2,10 +2,10 @@
   "artista": "Melendi",
   "slug": "melendi",
   "gira": "Pop Rock Tour",
-  "revisado": "2026-12-24",
+  "revisado": "2026-12-30",
   "fuente": "https://www.melendioficial.com/conciertos/",
   "fuente_nombre": "web oficial de Melendi",
-  "nota_2027": "A 19 de diciembre de 2026, la web oficial de Melendi publica 20 citas en España en 2027, de Baqueira-Beret (12-13 de marzo) a Almería (28 de agosto).",
+  "nota_2027": "A 30 de diciembre de 2026, la web oficial de Melendi publica 21 citas en España en 2027, de Baqueira-Beret (12-13 de marzo) a Almería (28 de agosto).",
   "fechas": [
     {
       "fecha": "2026-10-10",
@@ -172,6 +172,13 @@
       "ciudad": "Valladolid",
       "recinto": "Pingüinos Arena",
       "entradas": "https://tickets.oneboxtds.com/melendi_poprock_tour/select/3064336",
+      "ficha": "https://www.melendioficial.com/conciertos/"
+    },
+    {
+      "fecha": "2027-05-22",
+      "ciudad": "Vigo",
+      "recinto": "Instituto Feiral de Vigo (IFEVI)",
+      "entradas": "https://www.melendioficial.com/conciertos/",
       "ficha": "https://www.melendioficial.com/conciertos/"
     },
     {
