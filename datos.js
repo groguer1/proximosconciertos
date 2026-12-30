@@ -1,6 +1,6 @@
-// Generado por actualizar.py el 2026-12-29. No editar a mano.
+// Generado por actualizar.py el 2026-12-30. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-29",
+ "actualizado": "2026-12-30",
  "eventos": [
   {
    "titulo": "La Oreja de Van Gogh - Tantas cosas que contar Tour 2026",
@@ -1745,7 +1745,7 @@ window.AGENDA = {
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/la-fuga-20271029/",
-   "entradas": null,
+   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3102343?hl=es-ES",
    "agotado": false
   },
   {
