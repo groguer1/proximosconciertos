@@ -1,32 +1,14 @@
-// Generado por actualizar.py el 2026-12-30. No editar a mano.
+// Generado por actualizar.py el 2027-01-02. No editar a mano.
 window.AGENDA = {
- "actualizado": "2026-12-30",
+ "actualizado": "2027-01-02",
  "eventos": [
-  {
-   "titulo": "La Oreja de Van Gogh - Tantas cosas que contar Tour 2026",
-   "fecha": "2026-12-30T20:30:00",
-   "ciudad": "Madrid",
-   "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/la-oreja-de-van-gogh-tantas-cosas-que-contar-tour-2026/30-12-2026/20:30",
-   "entradas": "https://entradas.baila.fm/baila/select/2670865",
-   "agotado": false
-  },
-  {
-   "titulo": "Concierto Año Nuevo",
-   "fecha": "2027-01-01T19:30:00",
-   "ciudad": "Valencia",
-   "recinto": "Roig Arena",
-   "info": "https://www.roigarena.com/es/event/concierto-ano-nuevo-20270101/",
-   "entradas": "https://entradas.roigarena.com/roigarena/select/3044487",
-   "agotado": false
-  },
   {
    "titulo": "Harry Sinfónico | 12:00h",
    "fecha": "2027-01-02T12:00:00",
    "ciudad": "Valencia",
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/harry-sinfonico-12-270102/",
-   "entradas": "https://tickets.oneboxtds.com/roigarena/select/3052328?hl=es-ES",
+   "entradas": null,
    "agotado": false
   },
   {
@@ -187,7 +169,7 @@ window.AGENDA = {
    "fecha": "2027-01-19T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/muse-the-wow-signal-europa-tour",
+   "info": "https://www.movistararena.es/programacion/evento/muse-the-wow-signal-europa-tour/19-1-2027/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -205,7 +187,7 @@ window.AGENDA = {
    "fecha": "2027-01-20T20:30:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/muse-the-wow-signal-europa-tour",
+   "info": "https://www.movistararena.es/programacion/evento/muse-the-wow-signal-europa-tour/20-1-2027/20:30",
    "entradas": null,
    "agotado": false
   },
@@ -268,7 +250,7 @@ window.AGENDA = {
    "fecha": "2027-01-26T20:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/tini-futttura-world-tour",
+   "info": "https://www.movistararena.es/programacion/evento/tini-futttura-world-tour/26-1-2027/20:00",
    "entradas": null,
    "agotado": false
   },
@@ -277,7 +259,7 @@ window.AGENDA = {
    "fecha": "2027-01-27T20:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/tini-futttura-world-tour",
+   "info": "https://www.movistararena.es/programacion/evento/tini-futttura-world-tour/27-1-2027/20:00",
    "entradas": null,
    "agotado": false
   },
@@ -286,7 +268,7 @@ window.AGENDA = {
    "fecha": "2027-01-28T20:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/tini-futttura-world-tour",
+   "info": "https://www.movistararena.es/programacion/evento/tini-futttura-world-tour/28-1-2027/20:00",
    "entradas": null,
    "agotado": false
   },
@@ -349,7 +331,7 @@ window.AGENDA = {
    "fecha": "2027-01-31T20:00:00",
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
-   "info": "https://www.movistararena.es/programacion/evento/la-pantera",
+   "info": "https://www.movistararena.es/programacion/evento/la-pantera/31-1-2027/20:00",
    "entradas": null,
    "agotado": true
   },
@@ -701,7 +683,7 @@ window.AGENDA = {
    "ciudad": "Madrid",
    "recinto": "Movistar Arena",
    "info": "https://www.movistararena.es/programacion/evento/the-fugees-30th-anniversary-of-the-score/15-3-2027/21:00",
-   "entradas": null,
+   "entradas": "https://tickets.baila.fm/the-fugees-lauryn-hill-wyclef-jean-madrid-2027-15-mar-entradas",
    "agotado": false
   },
   {
@@ -1638,6 +1620,15 @@ window.AGENDA = {
    "recinto": "Roig Arena",
    "info": "https://www.roigarena.com/es/event/deacon-blue-20270924/",
    "entradas": "https://tickets.oneboxtds.com/roigarena/select/3015634?hl=es-ES",
+   "agotado": false
+  },
+  {
+   "titulo": "Monetochka",
+   "fecha": "2027-09-25T19:00:00",
+   "ciudad": "Valencia",
+   "recinto": "Roig Arena",
+   "info": "https://www.roigarena.com/es/event/monetochka-20270925-63459/",
+   "entradas": null,
    "agotado": false
   },
   {
